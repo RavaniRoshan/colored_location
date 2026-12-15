@@ -8,6 +8,10 @@ for students and newcomers in Prayagraj / IIIT-Allahabad. Built stateless-first:
 an offline-filtered OpenStreetMap seed, modeled air quality labeled honestly,
 and device-local reports. No confident color is ever drawn from missing data.
 
+> **Live demo:** https://ravaniroshan.github.io/colored_location/ · **Repo:** https://github.com/RavaniRoshan/colored_location
+>
+> ![colored_location demo](demo/demo.gif)
+>
 > Status: **Full MVP built** (iteration 2 of the goal loop): all five layers,
 > explain-my-color cards, intent presets, URL state, device-local reports, offline shell.
 > Seed currently builds from a labelled sample snapshot (5 anchors) — re-run
