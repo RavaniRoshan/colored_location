@@ -5,3 +5,8 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Demo capture artifacts (keep only demo.gif)
+demo/frames/
+demo/*.webm
+demo/*.png

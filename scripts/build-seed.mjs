@@ -88,7 +88,11 @@ export function buildSeed(raw, { sourceLabel, curatedBands = loadCuratedBands() 
       },
     });
   }
-  features.sort((a, b) => a.properties.id.localeCompare(b.properties.id));
+  // User-facing order: food/study first (primary jobs), then services; name A-Z inside.
+  const CATEGORY_ORDER = { restaurant: 0, cafe: 1, library: 2, hotel: 3, landmark: 4, bank: 5, fuel: 6, hospital: 7 };
+  features.sort((a, b) =>
+    ((CATEGORY_ORDER[a.properties.category] ?? 9) - (CATEGORY_ORDER[b.properties.category] ?? 9))
+    || a.properties.name.localeCompare(b.properties.name));
 
   const meta = {
     generatedAt: new Date().toISOString(),

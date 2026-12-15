@@ -274,7 +274,7 @@ export default function App() {
       </section>
 
       <footer className="attribution">
-        Map © OpenFreeMap © OpenMapTiles — Data from OpenStreetMap contributors (ODbL). Air: CAMS via Open-Meteo (CC-BY 4.0), modelled estimates. Seed provenance in seed.meta.json.
+        Basemap © OpenFreeMap / © CARTO, © OpenMapTiles — Data from OpenStreetMap contributors (ODbL). Air: CAMS via Open-Meteo (CC-BY 4.0), modelled estimates. Seed provenance in seed.meta.json.
       </footer>
     </main>
   );

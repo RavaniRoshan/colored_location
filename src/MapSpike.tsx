@@ -9,7 +9,11 @@ import type { ZoneFeature } from './lib/seed/types';
 setWorkerUrl(workerUrl);
 
 const LIGHT_STYLE = import.meta.env.VITE_MAP_STYLE_URL_LIGHT ?? 'https://tiles.openfreemap.org/styles/liberty';
-const DARK_STYLE = import.meta.env.VITE_MAP_STYLE_URL_DARK ?? 'https://tiles.openfreemap.org/styles/dark';
+// OpenFreeMap Dark is near-black/incomplete and CARTO keyless styles now
+// watermark/redirect (both verified). Default: self-generated dark style
+// (scripts/make-dark-style.mjs remaps OpenFreeMap Liberty paint colors on
+// the same keyless vector source) at public/dark-style.json. Env-overridable.
+const DARK_STYLE = import.meta.env.VITE_MAP_STYLE_URL_DARK ?? `${import.meta.env.BASE_URL}dark-style.json`;
 
 function webgl2Available(): boolean {
   try {
@@ -54,7 +58,7 @@ export default function MapSpike({ zones, zoneColors, selectedId, theme, onSelec
   useEffect(() => {
     if (selected && mapRef.current) {
       const [lng, lat] = selected.geometry.coordinates;
-      mapRef.current.flyTo({ center: [lng, lat], zoom: 16, duration: 800 });
+      mapRef.current.flyTo({ center: [lng, lat], zoom: 14.5, duration: 800 });
     }
   }, [selected]);
 
