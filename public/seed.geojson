@@ -1,0 +1,110 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.838,
+     25.455
+    ]
+   },
+   "properties": {
+    "id": "node/sample-civil-lines-bank",
+    "name": "Civil Lines bank (sample anchor)",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": "sample-civil-lines-bank",
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.7698,
+     25.4286
+    ]
+   },
+   "properties": {
+    "id": "node/sample-iiita-cafe",
+    "name": "Campus cafe (sample anchor)",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": "sample-iiita-cafe",
+    "openingHours": "Mo-Su 08:00-22:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.7713,
+     25.4278
+    ]
+   },
+   "properties": {
+    "id": "node/sample-iiita-library",
+    "name": "IIIT-A Central Library (sample anchor)",
+    "category": "library",
+    "osmType": "node",
+    "osmId": "sample-iiita-library",
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.782,
+     25.451
+    ]
+   },
+   "properties": {
+    "id": "node/sample-jhalwa-food",
+    "name": "Jhalwa market eatery (sample anchor)",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": "sample-jhalwa-food",
+    "openingHours": null,
+    "lit": "yes",
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.848,
+     25.442
+    ]
+   },
+   "properties": {
+    "id": "way/sample-ghat-approach-hotel",
+    "name": "Ghat approach hotel (sample anchor)",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": "sample-ghat-approach-hotel",
+    "openingHours": null,
+    "lit": "yes",
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  }
+ ]
+}

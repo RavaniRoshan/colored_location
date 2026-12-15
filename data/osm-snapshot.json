@@ -1,0 +1,17 @@
+{
+  "version": 0.6,
+  "generator": "colored_location committed SAMPLE snapshot (hand anchors; replace via scripts/fetch-snapshot.mjs)",
+  "osm3s": {
+    "timestamp_osm_base": null,
+    "copyright": "Sample anchors hand-placed for pipeline validation; not an OSM export."
+  },
+  "elements": [
+    { "type": "node", "id": "sample-iiita-library", "lat": 25.4278, "lon": 81.7713, "tags": { "name": "IIIT-A Central Library (sample anchor)", "amenity": "library" } },
+    { "type": "node", "id": "sample-iiita-cafe", "lat": 25.4286, "lon": 81.7698, "tags": { "name": "Campus cafe (sample anchor)", "amenity": "cafe", "opening_hours": "Mo-Su 08:00-22:00" } },
+    { "type": "node", "id": "sample-jhalwa-food", "lat": 25.451, "lon": 81.782, "tags": { "name": "Jhalwa market eatery (sample anchor)", "amenity": "restaurant", "lit": "yes" } },
+    { "type": "node", "id": "sample-civil-lines-bank", "lat": 25.455, "lon": 81.838, "tags": { "name": "Civil Lines bank (sample anchor)", "amenity": "bank" } },
+    { "type": "way", "id": "sample-ghat-approach-hotel", "center": { "lat": 25.442, "lon": 81.848 }, "tags": { "name": "Ghat approach hotel (sample anchor)", "tourism": "hotel", "lit": "yes" } },
+    { "type": "node", "id": "sample-outside-bbox", "lat": 26.85, "lon": 80.91, "tags": { "name": "Lucknow (must be filtered out)", "amenity": "cafe" } },
+    { "type": "node", "id": "sample-unnamed", "lat": 25.44, "lon": 81.83, "tags": { "amenity": "cafe" } }
+  ]
+}

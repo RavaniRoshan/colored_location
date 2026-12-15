@@ -1,0 +1,29 @@
+{
+  "name": "colored_location",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Map colored by live-feeling layers (vibe, crowd, comfort, pocket, open-now) — Week-0 spike + seed + scoring.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "seed": "node scripts/build-seed.mjs",
+    "validate-seed": "node scripts/validate-seed.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "6.22.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-map-gl": "8.1.3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "latest",
+    "typescript": "^5.7.2",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}
