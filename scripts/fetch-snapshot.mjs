@@ -9,12 +9,13 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 
 const BBOX = '(25.34,81.72,25.56,81.97)'; // tighter than audit bbox: faster, fairer
+// Bbox BEFORE tag filters — proven syntax from the Appendix E audit queries.
 const QUERIES = [
-  '(node["amenity"="cafe"]["name"]' + BBOX + ';way["amenity"="cafe"]["name"]' + BBOX + ';)',
-  '(node["amenity"~"^(restaurant|fast_food)$"]["name"]' + BBOX + ';way["amenity"~"^(restaurant|fast_food)$"]["name"]' + BBOX + ';)',
-  '(node["amenity"="library"]["name"]' + BBOX + ';way["amenity"="library"]["name"]' + BBOX + ';)',
-  '(node["tourism"~"^(hotel|hostel|guest_house)$"]["name"]' + BBOX + ';way["tourism"~"^(hotel|hostel|guest_house)$"]["name"]' + BBOX + ';)',
-  '(node["amenity"~"^(bank|atm|fuel)$"]["name"]' + BBOX + ';way["amenity"~"^(bank|atm|fuel)$"]["name"]' + BBOX + ';)',
+  '(node' + BBOX + '["amenity"="cafe"]["name"];way' + BBOX + '["amenity"="cafe"]["name"];)',
+  '(node' + BBOX + '["amenity"~"^(restaurant|fast_food)$"]["name"];way' + BBOX + '["amenity"~"^(restaurant|fast_food)$"]["name"];)',
+  '(node' + BBOX + '["amenity"="library"]["name"];way' + BBOX + '["amenity"="library"]["name"];)',
+  '(node' + BBOX + '["tourism"~"^(hotel|hostel|guest_house)$"]["name"];way' + BBOX + '["tourism"~"^(hotel|hostel|guest_house)$"]["name"];)',
+  '(node' + BBOX + '["amenity"~"^(bank|atm|fuel)$"]["name"];way' + BBOX + '["amenity"~"^(bank|atm|fuel)$"]["name"];)',
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

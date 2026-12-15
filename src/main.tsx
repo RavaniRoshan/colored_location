@@ -11,3 +11,10 @@ createRoot(rootEl).render(
     <App />
   </StrictMode>,
 );
+
+// Offline shell (production only — dev uses Vite HMR without SW interference).
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* offline is progressive enhancement */ });
+  });
+}

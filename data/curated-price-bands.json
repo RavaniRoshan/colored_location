@@ -1,0 +1,7 @@
+{
+  "note": "Hand-curated price bands applied by scripts/build-seed.mjs on name match. OSM price tags are effectively absent in Prayagraj (10 elements bbox-wide). Bands expire — re-verify before trusting.",
+  "rules": [
+    { "nameIncludes": "Campus cafe", "priceBand": "₹" },
+    { "nameIncludes": "Jhalwa market eatery", "priceBand": "₹" }
+  ]
+}

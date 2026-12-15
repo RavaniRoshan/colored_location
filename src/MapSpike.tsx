@@ -22,12 +22,14 @@ function webgl2Available(): boolean {
 
 interface Props {
   zones: ZoneFeature[];
+  /** Per-zone fill color for the ACTIVE layer (computed in App via layers.ts). */
+  zoneColors: Record<string, string>;
   selectedId: string | null;
   theme: 'light' | 'dark';
   onSelect: (id: string) => void;
 }
 
-export default function MapSpike({ zones, selectedId, theme, onSelect }: Props) {
+export default function MapSpike({ zones, zoneColors, selectedId, theme, onSelect }: Props) {
   const mapRef = useRef<MapRef>(null);
   const [runtimeError, setRuntimeError] = useState<string | null>(null);
   const supportsWebgl2 = useMemo(webgl2Available, []);
@@ -40,11 +42,11 @@ export default function MapSpike({ zones, selectedId, theme, onSelect }: Props) 
           ...z,
           properties: {
             ...z.properties,
-            color: z.properties.lit === 'yes' ? '#2ca02c' : '#3386c0',
+            color: zoneColors[z.properties.id] ?? '#9ca3af',
           },
         })),
       }) as GeoJSON.FeatureCollection,
-    [zones],
+    [zones, zoneColors],
   );
 
   const selected = zones.find((z) => z.properties.id === selectedId) ?? null;

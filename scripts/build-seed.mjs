@@ -10,7 +10,7 @@
  * (way centers accepted from Overpass `out center;`). Unknowns stay null —
  * never inferred closed/unlit/unpriced. Runtime app code never calls Overpass.
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 export const BBOX = [25.3, 81.7, 25.6, 82.0]; // south, west, north, east (Prayagraj audit bbox)
@@ -45,7 +45,14 @@ function elementsOf(raw) {
   return raw.elements ?? [];
 }
 
-export function buildSeed(raw, { sourceLabel }) {
+function loadCuratedBands() {
+  try {
+    if (!existsSync('data/curated-price-bands.json')) return [];
+    return JSON.parse(readFileSync('data/curated-price-bands.json', 'utf8')).rules ?? [];
+  } catch { return []; }
+}
+
+export function buildSeed(raw, { sourceLabel, curatedBands = loadCuratedBands() }) {
   const [south, west, north, east] = BBOX;
   const seen = new Set();
   const features = [];
@@ -76,7 +83,7 @@ export function buildSeed(raw, { sourceLabel }) {
         osmId: el.id ?? null,
         openingHours: tags.opening_hours ?? null,
         lit: tags.lit ?? null,
-        priceBand: null, // curated layer; never scraped/inferred
+        priceBand: curatedBands.find((r) => tags.name?.includes(r.nameIncludes))?.priceBand ?? null, // hand-curated only; never scraped/inferred
         verifiedAt: (raw.osm3s?.timestamp_osm_base ?? new Date().toISOString()).slice(0, 10),
       },
     });

@@ -39,7 +39,7 @@
     "osmId": "sample-iiita-cafe",
     "openingHours": "Mo-Su 08:00-22:00",
     "lit": null,
-    "priceBand": null,
+    "priceBand": "₹",
     "verifiedAt": "2026-12-15"
    }
   },
@@ -81,7 +81,7 @@
     "osmId": "sample-jhalwa-food",
     "openingHours": null,
     "lit": "yes",
-    "priceBand": null,
+    "priceBand": "₹",
     "verifiedAt": "2026-12-15"
    }
   },

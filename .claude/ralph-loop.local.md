@@ -1,19 +1,22 @@
 ---
 active: false
-iteration: 1
+iteration: 2
 max_iterations: 20
 completion_promise: null
 ---
 
-# colored_location — Week-0 Goal (Spike + Seed + Scoring)
+# colored_location — FULL BUILD Goal (Iteration 2; owner directive 2026-12-15: do not stop until everything is complete)
 
 ## Objective
-Build the Week-0 foundation for colored_location in a personal git repo at
-/home/shiva/hack-code: a gated MapLibre stack spike, a seed-data schema +
-pipeline skeleton with a validated Prayagraj sample, and a tested India-NAQI /
-signal scoring engine. Proposal-ready docs (README/CONTRIBUTING) included.
-No full UI, no backend, no live APIs in browser JS beyond OpenFreeMap tiles
-and (later) Open-Meteo.
+Complete the FULL MVP of colored_location in /home/shiva/hack-code per
+research/colored_location.md §10 frozen scope: all five layers (Vibe,
+Crowd-typical, Comfort-modelled-NAQI, Pocket-curated, Open-Now-where-known),
+explain-my-color cards, intent chips, URL state, device-local reports with
+expiry, offline shell, list-mirror a11y. Week-0 (iteration 1) already done:
+MapLibre spike, seed pipeline, NAQI/scoring engine + tests, commit cab089d.
+Do not stop until TODO.md ALL_TASKS_COMPLETE with test+build+seed+smoke green.
+No backend, no keyed APIs in browser JS. CAMS is the only live data API and
+is always labeled modelled/estimated.
 
 Locked decisions (user-confirmed 2026-12-15):
 - Stack: MapLibre GL JS 6.22.0 + react-map-gl 8.1.3, React 18, Vite worker
@@ -39,6 +42,12 @@ Complete when TODO.md shows [x] ALL_TASKS_COMPLETE, with:
 - `ls dist/assets/ | grep -i worker`
 
 ## Iteration log
+- Iteration 2 (2026-12-15): FULL BUILD complete (T8-T16). 24/24 tests, build +
+  seed validate + preview smoke green. All 5 layers, CAMS comfort adapter
+  (live API verified), intents, explain-my-color, URL state, local reports,
+  offline SW. Pending external retries recorded in TODO.md (Overpass
+  snapshot 502, on-device visual/SW check, CAMS-vs-CPCB validation).
+  Loop closed by owner directive: full criteria met.
 - Iteration 1 (2026-12-15): T1-T7 complete. npm test 10/10 (fixed NAQI above-scale
   extrapolation bug + one wrong test expectation), npm run build OK with worker
   asset in dist/, seed validate PASS (5 sample anchors), preview smoke all 200.
