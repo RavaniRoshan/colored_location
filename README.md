@@ -11,6 +11,18 @@ and device-local reports. No confident color is ever drawn from missing data.
 > **Live demo:** https://ravaniroshan.github.io/colored_location/ · **Repo:** https://github.com/RavaniRoshan/colored_location
 >
 > ![colored_location demo](demo/demo.gif)
+
+### Screenshots
+
+| Comfort layer (live CAMS → India NAQI) | "Why this color?" explain-my-color card |
+|---|---|
+| ![Comfort layer](docs/demo-comfort.png) | ![Explain-my-color card](docs/demo-detail.png) |
+
+| Dark map (generated dark style) |
+|---|
+| ![Dark map](docs/demo-dark.png) |
+
+Full walkthrough video: [`demo/demo.webm`](demo/demo.webm)
 >
 > Status: **Full MVP built** (iteration 2 of the goal loop): all five layers,
 > explain-my-color cards, intent presets, URL state, device-local reports, offline shell.
