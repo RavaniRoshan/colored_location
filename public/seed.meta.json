@@ -1,25 +1,26 @@
 {
- "generatedAt": "2026-12-15T11:13:27.159Z",
+ "generatedAt": "2026-12-15T11:27:13.617Z",
  "source": "OSM snapshot data/osm-snapshot.json",
- "sourceTimestamp": null,
+ "sourceTimestamp": "2026-12-15T11:25:29Z",
  "bbox": [
   25.3,
   81.7,
   25.6,
   82
  ],
- "featureCount": 5,
+ "featureCount": 333,
  "countsByCategory": {
-  "library": 1,
-  "cafe": 1,
-  "restaurant": 1,
-  "bank": 1,
-  "hotel": 1
+  "cafe": 25,
+  "restaurant": 152,
+  "library": 4,
+  "hotel": 50,
+  "bank": 78,
+  "fuel": 24
  },
  "licence": "ODbL 1.0 (OpenStreetMap contributors); snapshot, not live data",
  "attribution": "© OpenStreetMap contributors",
  "notes": [
-  "skipped: unnamed=1 category=0 bbox=1 geometry=0",
+  "skipped: unnamed=0 category=0 bbox=0 geometry=0",
   "openingHours/lit null means unknown, never closed/unlit",
   "priceBand is hand-curated only; null = unknown"
  ]

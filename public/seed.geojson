@@ -6,16 +6,16 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.838,
-     25.455
+     81.863595,
+     25.390893
     ]
    },
    "properties": {
-    "id": "node/sample-civil-lines-bank",
-    "name": "Civil Lines bank (sample anchor)",
+    "id": "node/10020519289",
+    "name": "Punjab National Bank",
     "category": "bank",
     "osmType": "node",
-    "osmId": "sample-civil-lines-bank",
+    "osmId": 10020519289,
     "openingHours": null,
     "lit": null,
     "priceBand": null,
@@ -27,37 +27,16 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.7698,
-     25.4286
+     81.863643,
+     25.390707
     ]
    },
    "properties": {
-    "id": "node/sample-iiita-cafe",
-    "name": "Campus cafe (sample anchor)",
-    "category": "cafe",
+    "id": "node/10020544858",
+    "name": "Bank of India",
+    "category": "bank",
     "osmType": "node",
-    "osmId": "sample-iiita-cafe",
-    "openingHours": "Mo-Su 08:00-22:00",
-    "lit": null,
-    "priceBand": "₹",
-    "verifiedAt": "2026-12-15"
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     81.7713,
-     25.4278
-    ]
-   },
-   "properties": {
-    "id": "node/sample-iiita-library",
-    "name": "IIIT-A Central Library (sample anchor)",
-    "category": "library",
-    "osmType": "node",
-    "osmId": "sample-iiita-library",
+    "osmId": 10020544858,
     "openingHours": null,
     "lit": null,
     "priceBand": null,
@@ -69,19 +48,82 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.782,
-     25.451
+     81.863717,
+     25.392142
     ]
    },
    "properties": {
-    "id": "node/sample-jhalwa-food",
-    "name": "Jhalwa market eatery (sample anchor)",
+    "id": "node/10020552332",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10020552332,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865974,
+     25.38803
+    ]
+   },
+   "properties": {
+    "id": "node/10023377120",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10023377120,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.86344,
+     25.390004
+    ]
+   },
+   "properties": {
+    "id": "node/10023496028",
+    "name": "Punjab National Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10023496028,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.862754,
+     25.390777
+    ]
+   },
+   "properties": {
+    "id": "node/10023544803",
+    "name": "Sethi Punjabi Dhaba",
     "category": "restaurant",
     "osmType": "node",
-    "osmId": "sample-jhalwa-food",
+    "osmId": 10023544803,
     "openingHours": null,
-    "lit": "yes",
-    "priceBand": "₹",
+    "lit": null,
+    "priceBand": null,
     "verifiedAt": "2026-12-15"
    }
   },
@@ -90,18 +132,6864 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     81.848,
-     25.442
+     81.86931,
+     25.401669
     ]
    },
    "properties": {
-    "id": "way/sample-ghat-approach-hotel",
-    "name": "Ghat approach hotel (sample anchor)",
+    "id": "node/10026154986",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10026154986,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869373,
+     25.401734
+    ]
+   },
+   "properties": {
+    "id": "node/10026161155",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10026161155,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869299,
+     25.40166
+    ]
+   },
+   "properties": {
+    "id": "node/10026163533",
+    "name": "Kushwaha Sweets And Namkeen",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10026163533,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869726,
+     25.402027
+    ]
+   },
+   "properties": {
+    "id": "node/10031843478",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10031843478,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868487,
+     25.401167
+    ]
+   },
+   "properties": {
+    "id": "node/10041110037",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10041110037,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.829607,
+     25.451158
+    ]
+   },
+   "properties": {
+    "id": "node/10060116290",
+    "name": "IDFC First Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10060116290,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83623,
+     25.449773
+    ]
+   },
+   "properties": {
+    "id": "node/10089009816",
+    "name": "Central Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10089009816,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830481,
+     25.450579
+    ]
+   },
+   "properties": {
+    "id": "node/10095115381",
+    "name": "Pizza Hut",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10095115381,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834915,
+     25.451897
+    ]
+   },
+   "properties": {
+    "id": "node/10095118195",
+    "name": "Banarasi Chaat Bhandar",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10095118195,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868644,
+     25.40266
+    ]
+   },
+   "properties": {
+    "id": "node/10111022032",
+    "name": "Busybee",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10111022032,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834206,
+     25.449917
+    ]
+   },
+   "properties": {
+    "id": "node/10153717487",
+    "name": "Domino's",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10153717487,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833127,
+     25.450799
+    ]
+   },
+   "properties": {
+    "id": "node/10225005502",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10225005502,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834063,
+     25.436335
+    ]
+   },
+   "properties": {
+    "id": "node/10232411926",
+    "name": "Hari Ram & Sons",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10232411926,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834079,
+     25.43648
+    ]
+   },
+   "properties": {
+    "id": "node/10232414498",
+    "name": "Shri Radhe Ras Kunj Sweet House",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10232414498,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874083,
+     25.398636
+    ]
+   },
+   "properties": {
+    "id": "node/10628614566",
+    "name": "Burger Games",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10628614566,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874378,
+     25.398512
+    ]
+   },
+   "properties": {
+    "id": "node/10647829949",
+    "name": "Amul",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10647829949,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.84294,
+     25.411074
+    ]
+   },
+   "properties": {
+    "id": "node/10653988632",
+    "name": "Higgins IX CI",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10653988632,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863298,
+     25.399065
+    ]
+   },
+   "properties": {
+    "id": "node/10660303619",
+    "name": "Habib Hotel",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10660303619,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.867039,
+     25.399816
+    ]
+   },
+   "properties": {
+    "id": "node/10666054853",
+    "name": "Mishthi",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10666054853,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869101,
+     25.40138
+    ]
+   },
+   "properties": {
+    "id": "node/10666073103",
+    "name": "IDFC First Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10666073103,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83246,
+     25.451436
+    ]
+   },
+   "properties": {
+    "id": "node/10678748594",
+    "name": "Bikanerwala",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10678748594,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833464,
+     25.454728
+    ]
+   },
+   "properties": {
+    "id": "node/10678767219",
+    "name": "Old School Cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 10678767219,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83549,
+     25.455806
+    ]
+   },
+   "properties": {
+    "id": "node/10678776549",
+    "name": "Domino's",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10678776549,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835509,
+     25.455944
+    ]
+   },
+   "properties": {
+    "id": "node/10678776550",
+    "name": "Pizza Hut",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10678776550,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.840995,
+     25.4365
+    ]
+   },
+   "properties": {
+    "id": "node/10800803726",
+    "name": "Pawan Namkeen",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10800803726,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.841068,
+     25.436481
+    ]
+   },
+   "properties": {
+    "id": "node/10800975640",
+    "name": "Sulaki Lal Sri Nath & Sons",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10800975640,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.840543,
+     25.437851
+    ]
+   },
+   "properties": {
+    "id": "node/10800984541",
+    "name": "Union Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10800984541,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.840707,
+     25.438009
+    ]
+   },
+   "properties": {
+    "id": "node/10801005117",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10801005117,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836949,
+     25.452479
+    ]
+   },
+   "properties": {
+    "id": "node/10839020073",
+    "name": "Cafe Coffee Day",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 10839020073,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836757,
+     25.453014
+    ]
+   },
+   "properties": {
+    "id": "node/10839103154",
+    "name": "Kamdhenu Confectionary",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10839103154,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836957,
+     25.452515
+    ]
+   },
+   "properties": {
+    "id": "node/10839107956",
+    "name": "Belgian Waffle Co",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10839107956,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836127,
+     25.455706
+    ]
+   },
+   "properties": {
+    "id": "node/10894066350",
+    "name": "AU Small Finance Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10894066350,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.837439,
+     25.455148
+    ]
+   },
+   "properties": {
+    "id": "node/10894128861",
+    "name": "Curry Leaf",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10894128861,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.844609,
+     25.377968
+    ]
+   },
+   "properties": {
+    "id": "node/10896850147",
+    "name": "MY HOME",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 10896850147,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.846113,
+     25.379769
+    ]
+   },
+   "properties": {
+    "id": "node/10896850193",
+    "name": "AGGRAHRI FAST FOOD",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10896850193,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.844718,
+     25.377636
+    ]
+   },
+   "properties": {
+    "id": "node/10896850197",
+    "name": "GAYATRI",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 10896850197,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.84887,
+     25.376957
+    ]
+   },
+   "properties": {
+    "id": "node/10896850199",
+    "name": "SBI ATM",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10896850199,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.848972,
+     25.376899
+    ]
+   },
+   "properties": {
+    "id": "node/10896850200",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10896850200,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868239,
+     25.472087
+    ]
+   },
+   "properties": {
+    "id": "node/10960113698",
+    "name": "Allahabad Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 10960113698,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.866532,
+     25.464616
+    ]
+   },
+   "properties": {
+    "id": "node/10960138517",
+    "name": "Raj Sweets Shop",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10960138517,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865399,
+     25.464183
+    ]
+   },
+   "properties": {
+    "id": "node/10960143113",
+    "name": "DEENA NATH CORNER",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 10960143113,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.8638,
+     25.392452
+    ]
+   },
+   "properties": {
+    "id": "node/11029469929",
+    "name": "ICICI Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11029469929,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863736,
+     25.392236
+    ]
+   },
+   "properties": {
+    "id": "node/11198939259",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11198939259,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834998,
+     25.451956
+    ]
+   },
+   "properties": {
+    "id": "node/11243031125",
+    "name": "Kailash Parbat",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11243031125,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835284,
+     25.45205
+    ]
+   },
+   "properties": {
+    "id": "node/11243066461",
+    "name": "CHICAGO PIZZA",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11243066461,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.860996,
+     25.394022
+    ]
+   },
+   "properties": {
+    "id": "node/11252077106",
+    "name": "Banarasi Sweets",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11252077106,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.867929,
+     25.40655
+    ]
+   },
+   "properties": {
+    "id": "node/11268665581",
+    "name": "Royal Castle",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11268665581,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869542,
+     25.402561
+    ]
+   },
+   "properties": {
+    "id": "node/11425640226",
+    "name": "New Zaika",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11425640226,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869544,
+     25.402352
+    ]
+   },
+   "properties": {
+    "id": "node/11438135776",
+    "name": "Al Zaika",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11438135776,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835193,
+     25.452048
+    ]
+   },
+   "properties": {
+    "id": "node/11482143880",
+    "name": "Pehelwan Juice Corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11482143880,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863077,
+     25.490615
+    ]
+   },
+   "properties": {
+    "id": "node/11694551484",
+    "name": "SWAMI VIVEKANANDA HOSTEL",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 11694551484,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.840836,
+     25.46223
+    ]
+   },
+   "properties": {
+    "id": "node/11694614027",
+    "name": "SUVISTO SHAKES",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 11694614027,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.870656,
+     25.464629
+    ]
+   },
+   "properties": {
+    "id": "node/11694720430",
+    "name": "Punjab National ATM",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11694720430,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.871591,
+     25.46547
+    ]
+   },
+   "properties": {
+    "id": "node/11694720435",
+    "name": "Nirvana Foods",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11694720435,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.871998,
+     25.465771
+    ]
+   },
+   "properties": {
+    "id": "node/11694720438",
+    "name": "United Bank Of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11694720438,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869735,
+     25.464204
+    ]
+   },
+   "properties": {
+    "id": "node/11694720439",
+    "name": "Ratnasagar",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11694720439,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869426,
+     25.46342
+    ]
+   },
+   "properties": {
+    "id": "node/11694720441",
+    "name": "Prakhar Library",
+    "category": "library",
+    "osmType": "node",
+    "osmId": 11694720441,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864933,
+     25.4634
+    ]
+   },
+   "properties": {
+    "id": "node/11694720443",
+    "name": "Hot Pizza Ace",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11694720443,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.8655,
+     25.46384
+    ]
+   },
+   "properties": {
+    "id": "node/11694720444",
+    "name": "Abhi fast food corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11694720444,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865813,
+     25.463525
+    ]
+   },
+   "properties": {
+    "id": "node/11694720447",
+    "name": "Allahabad Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11694720447,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.866117,
+     25.463535
+    ]
+   },
+   "properties": {
+    "id": "node/11694720448",
+    "name": "SP Memorial Girls Hostel",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 11694720448,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.866085,
+     25.462413
+    ]
+   },
+   "properties": {
+    "id": "node/11694720450",
+    "name": "Vinayak Digital Library",
+    "category": "library",
+    "osmType": "node",
+    "osmId": 11694720450,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.866336,
+     25.462353
+    ]
+   },
+   "properties": {
+    "id": "node/11694720451",
+    "name": "Anjali Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11694720451,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859026,
+     25.463838
+    ]
+   },
+   "properties": {
+    "id": "node/11694720464",
+    "name": "MAHI CAFE",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 11694720464,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.856813,
+     25.465634
+    ]
+   },
+   "properties": {
+    "id": "node/11694720465",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11694720465,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.855565,
+     25.464539
+    ]
+   },
+   "properties": {
+    "id": "node/11694720466",
+    "name": "SIR SUNDER LAL HOSTEL",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 11694720466,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.852189,
+     25.446367
+    ]
+   },
+   "properties": {
+    "id": "node/11697121059",
+    "name": "jaiswal dosa",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11697121059,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.883757,
+     25.4422
+    ]
+   },
+   "properties": {
+    "id": "node/11697189652",
+    "name": "STATE BANK OF INDIA",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 11697189652,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.867085,
+     25.442863
+    ]
+   },
+   "properties": {
+    "id": "node/11715624943",
+    "name": "Bharat Petroleum",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 11715624943,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834876,
+     25.451402
+    ]
+   },
+   "properties": {
+    "id": "node/11804311696",
+    "name": "Mela Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11804311696,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.839608,
+     25.449281
+    ]
+   },
+   "properties": {
+    "id": "node/11915096815",
+    "name": "Fika",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11915096815,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863712,
+     25.392126
+    ]
+   },
+   "properties": {
+    "id": "node/11919160489",
+    "name": "The Indian Food Plaza",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11919160489,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834671,
+     25.455436
+    ]
+   },
+   "properties": {
+    "id": "node/11921491634",
+    "name": "Rasna Buzz",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 11921491634,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834113,
+     25.455544
+    ]
+   },
+   "properties": {
+    "id": "node/11921510396",
+    "name": "Haldiram Bhujiawala",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11921510396,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834027,
+     25.455577
+    ]
+   },
+   "properties": {
+    "id": "node/11921511578",
+    "name": "Subway",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11921511578,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83401,
+     25.455577
+    ]
+   },
+   "properties": {
+    "id": "node/11921511579",
+    "name": "La Pino's Pizza",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11921511579,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835029,
+     25.455293
+    ]
+   },
+   "properties": {
+    "id": "node/11921533972",
+    "name": "William John's Pizza",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11921533972,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.803591,
+     25.431006
+    ]
+   },
+   "properties": {
+    "id": "node/11927501913",
+    "name": "CAFÉ 60 FEET",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 11927501913,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834556,
+     25.355729
+    ]
+   },
+   "properties": {
+    "id": "node/12045102168",
+    "name": "Baba Dhaba And Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12045102168,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832574,
+     25.452021
+    ]
+   },
+   "properties": {
+    "id": "node/12084555506",
+    "name": "Muktanand Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12084555506,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832585,
+     25.451732
+    ]
+   },
+   "properties": {
+    "id": "node/12084578204",
+    "name": "City Union Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12084578204,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834374,
+     25.447911
+    ]
+   },
+   "properties": {
+    "id": "node/12088324140",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12088324140,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830185,
+     25.451428
+    ]
+   },
+   "properties": {
+    "id": "node/12091984069",
+    "name": "Canara Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12091984069,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.822476,
+     25.432026
+    ]
+   },
+   "properties": {
+    "id": "node/12093758286",
+    "name": "Pahalwan Juice Stuff",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12093758286,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83292,
+     25.452392
+    ]
+   },
+   "properties": {
+    "id": "node/12094585049",
+    "name": "Pind Balluchi",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12094585049,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83568,
+     25.455644
+    ]
+   },
+   "properties": {
+    "id": "node/12105654526",
+    "name": "Basu's Kitchen",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12105654526,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834092,
+     25.452659
+    ]
+   },
+   "properties": {
+    "id": "node/12179536471",
+    "name": "Starbucks",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 12179536471,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834835,
+     25.454654
+    ]
+   },
+   "properties": {
+    "id": "node/12197415227",
+    "name": "Aryan",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12197415227,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.911515,
+     25.4292
+    ]
+   },
+   "properties": {
+    "id": "node/12321301589",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12321301589,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.911889,
+     25.429273
+    ]
+   },
+   "properties": {
+    "id": "node/12321301590",
+    "name": "Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12321301590,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913934,
+     25.428545
+    ]
+   },
+   "properties": {
+    "id": "node/12321301594",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12321301594,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913378,
+     25.426262
+    ]
+   },
+   "properties": {
+    "id": "node/12321336610",
+    "name": "Atulyam Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12321336610,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.930171,
+     25.422722
+    ]
+   },
+   "properties": {
+    "id": "node/12321336612",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12321336612,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.910185,
+     25.427915
+    ]
+   },
+   "properties": {
+    "id": "node/12330752376",
+    "name": "Maharaja Dosa",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12330752376,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.912386,
+     25.42591
+    ]
+   },
+   "properties": {
+    "id": "node/12330752381",
+    "name": "Chai Sutta Bar",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 12330752381,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.919772,
+     25.426674
+    ]
+   },
+   "properties": {
+    "id": "node/12330765714",
+    "name": "Indian Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12330765714,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864048,
+     25.492783
+    ]
+   },
+   "properties": {
+    "id": "node/12538749804",
+    "name": "Central Library",
+    "category": "library",
+    "osmType": "node",
+    "osmId": 12538749804,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.82212,
+     25.451185
+    ]
+   },
+   "properties": {
+    "id": "node/12595679966",
+    "name": "HOTEL MILLENIUM INN",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 12595679966,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832531,
+     25.451707
+    ]
+   },
+   "properties": {
+    "id": "node/12595798911",
+    "name": "UNION BANK",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12595798911,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834858,
+     25.450764
+    ]
+   },
+   "properties": {
+    "id": "node/12623251080",
+    "name": "Verse Vista",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 12623251080,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832518,
+     25.451877
+    ]
+   },
+   "properties": {
+    "id": "node/12652008661",
+    "name": "Zone Connect by The Park",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 12652008661,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.831592,
+     25.429796
+    ]
+   },
+   "properties": {
+    "id": "node/12704270083",
+    "name": "La Pino's",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12704270083,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835818,
+     25.455429
+    ]
+   },
+   "properties": {
+    "id": "node/12712724786",
+    "name": "Kulhad Coffee Cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 12712724786,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835873,
+     25.455416
+    ]
+   },
+   "properties": {
+    "id": "node/12712764057",
+    "name": "Momo Castle",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12712764057,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868308,
+     25.403157
+    ]
+   },
+   "properties": {
+    "id": "node/12717671701",
+    "name": "Bank of Maharashtra",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12717671701,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830837,
+     25.451213
+    ]
+   },
+   "properties": {
+    "id": "node/12768666657",
+    "name": "Shahenshah",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12768666657,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830897,
+     25.451531
+    ]
+   },
+   "properties": {
+    "id": "node/12768666658",
+    "name": "ICICI Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12768666658,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.838598,
+     25.455047
+    ]
+   },
+   "properties": {
+    "id": "node/12791066268",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12791066268,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.828768,
+     25.46467
+    ]
+   },
+   "properties": {
+    "id": "node/12791177799",
+    "name": "Radisson",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 12791177799,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834098,
+     25.436839
+    ]
+   },
+   "properties": {
+    "id": "node/12791712226",
+    "name": "Mata Deen & Sons",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12791712226,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834237,
+     25.436975
+    ]
+   },
+   "properties": {
+    "id": "node/12791712227",
+    "name": "Nirala Mishthan Bhandar",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12791712227,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834176,
+     25.436534
+    ]
+   },
+   "properties": {
+    "id": "node/12791712229",
+    "name": "Baba Chat Bhandar",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12791712229,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835489,
+     25.455357
+    ]
+   },
+   "properties": {
+    "id": "node/12791819822",
+    "name": "Dilli-6",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12791819822,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.84087,
+     25.439781
+    ]
+   },
+   "properties": {
+    "id": "node/12802529813",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12802529813,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835816,
+     25.455753
+    ]
+   },
+   "properties": {
+    "id": "node/12826042436",
+    "name": "Caffe Americanos",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 12826042436,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835719,
+     25.455322
+    ]
+   },
+   "properties": {
+    "id": "node/12826072265",
+    "name": "Dada Dosa Center",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12826072265,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83264,
+     25.453003
+    ]
+   },
+   "properties": {
+    "id": "node/12829690166",
+    "name": "Dosa Plaza",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12829690166,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830442,
+     25.450208
+    ]
+   },
+   "properties": {
+    "id": "node/12844677889",
+    "name": "Hotel Valentines",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 12844677889,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.822774,
+     25.431953
+    ]
+   },
+   "properties": {
+    "id": "node/12847114011",
+    "name": "Madina Hotel",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 12847114011,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826016,
+     25.431334
+    ]
+   },
+   "properties": {
+    "id": "node/12847158869",
+    "name": "Ballimaran Nahari",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12847158869,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.825901,
+     25.431192
+    ]
+   },
+   "properties": {
+    "id": "node/12847177528",
+    "name": "Changezi Point",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12847177528,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836144,
+     25.426917
+    ]
+   },
+   "properties": {
+    "id": "node/12847183356",
+    "name": "HP",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 12847183356,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.841458,
+     25.438597
+    ]
+   },
+   "properties": {
+    "id": "node/12847185870",
+    "name": "Bharat Petroleum",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 12847185870,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826407,
+     25.466427
+    ]
+   },
+   "properties": {
+    "id": "node/12862176250",
+    "name": "Baithak Cafe",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12862176250,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826563,
+     25.466266
+    ]
+   },
+   "properties": {
+    "id": "node/12862183635",
+    "name": "Halt by default",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12862183635,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.867159,
+     25.39993
+    ]
+   },
+   "properties": {
+    "id": "node/12869875457",
+    "name": "IDBI Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 12869875457,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.819403,
+     25.430738
+    ]
+   },
+   "properties": {
+    "id": "node/12887128070",
+    "name": "Domino's",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12887128070,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913548,
+     25.428365
+    ]
+   },
+   "properties": {
+    "id": "node/12892331133",
+    "name": "Pal Baati Chokha Daal Chawal Corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12892331133,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.91339,
+     25.426503
+    ]
+   },
+   "properties": {
+    "id": "node/12893777533",
+    "name": "BalaJi Fast Food and Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12893777533,
+    "openingHours": "Mo-Su,PH 12:00-22:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.915129,
+     25.426365
+    ]
+   },
+   "properties": {
+    "id": "node/12895154334",
+    "name": "Prayag (Yadav) Dosa",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12895154334,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863121,
+     25.448632
+    ]
+   },
+   "properties": {
+    "id": "node/12906090652",
+    "name": "Indian Oil",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 12906090652,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834604,
+     25.452214
+    ]
+   },
+   "properties": {
+    "id": "node/12915106710",
+    "name": "Rolla Rappa",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12915106710,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.910509,
+     25.426244
+    ]
+   },
+   "properties": {
+    "id": "node/12917548513",
+    "name": "King's Pizza Factory",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12917548513,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.82874,
+     25.428631
+    ]
+   },
+   "properties": {
+    "id": "node/12917966002",
+    "name": "Kamdhenu",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12917966002,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.828555,
+     25.428182
+    ]
+   },
+   "properties": {
+    "id": "node/12917966003",
+    "name": "The Belgian Waffle Co.",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12917966003,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.916734,
+     25.426104
+    ]
+   },
+   "properties": {
+    "id": "node/12944657854",
+    "name": "Naveen Sweet House",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 12944657854,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.825081,
+     25.467022
+    ]
+   },
+   "properties": {
+    "id": "node/13028181160",
+    "name": "Aahar Vihar",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13028181160,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.825448,
+     25.46698
+    ]
+   },
+   "properties": {
+    "id": "node/13028266551",
+    "name": "Darshan Inn",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 13028266551,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.823576,
+     25.431788
+    ]
+   },
+   "properties": {
+    "id": "node/13028353342",
+    "name": "Qadir Bukhsh Sweets",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13028353342,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863696,
+     25.390577
+    ]
+   },
+   "properties": {
+    "id": "node/13034049028",
+    "name": "The Dulcet Bakery Cafe & Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13034049028,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864369,
+     25.39734
+    ]
+   },
+   "properties": {
+    "id": "node/13051385208",
+    "name": "Burger Singh",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13051385208,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913837,
+     25.428029
+    ]
+   },
+   "properties": {
+    "id": "node/13056188406",
+    "name": "Sangam Chinese Corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13056188406,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833681,
+     25.449901
+    ]
+   },
+   "properties": {
+    "id": "node/13061995816",
+    "name": "Union Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 13061995816,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833648,
+     25.449841
+    ]
+   },
+   "properties": {
+    "id": "node/13061995817",
+    "name": "Hotel Samrat",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 13061995817,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833633,
+     25.449844
+    ]
+   },
+   "properties": {
+    "id": "node/13061995818",
+    "name": "Eden - Cafe by Connoisseur",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13061995818,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832785,
+     25.453463
+    ]
+   },
+   "properties": {
+    "id": "node/13064687695",
+    "name": "Sankalp",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13064687695,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83266,
+     25.45345
+    ]
+   },
+   "properties": {
+    "id": "node/13064695535",
+    "name": "Kamdhenu Sweets",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13064695535,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.828993,
+     25.454789
+    ]
+   },
+   "properties": {
+    "id": "node/13075427034",
+    "name": "Meals on Wheels",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13075427034,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.829211,
+     25.453991
+    ]
+   },
+   "properties": {
+    "id": "node/13075484875",
+    "name": "Barista",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 13075484875,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826059,
+     25.431317
+    ]
+   },
+   "properties": {
+    "id": "node/13076164112",
+    "name": "Al-Ghausia Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13076164112,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826112,
+     25.431305
+    ]
+   },
+   "properties": {
+    "id": "node/13076164125",
+    "name": "Allahabad Kebab Paratha",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13076164125,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.824244,
+     25.431784
+    ]
+   },
+   "properties": {
+    "id": "node/13076170153",
+    "name": "Orhan Shawarma House",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13076170153,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826376,
+     25.431258
+    ]
+   },
+   "properties": {
+    "id": "node/13076902923",
+    "name": "Dil Bahar Lassi House",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13076902923,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826411,
+     25.431265
+    ]
+   },
+   "properties": {
+    "id": "node/13076902924",
+    "name": "Best Lassi House",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13076902924,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826319,
+     25.431245
+    ]
+   },
+   "properties": {
+    "id": "node/13076918513",
+    "name": "Warsi Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13076918513,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.844458,
+     25.440318
+    ]
+   },
+   "properties": {
+    "id": "node/13077398248",
+    "name": "New Triveni Cottage",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 13077398248,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.84922,
+     25.438698
+    ]
+   },
+   "properties": {
+    "id": "node/13159793201",
+    "name": "Tara Hotel Pure-Veg",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13159793201,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913137,
+     25.426503
+    ]
+   },
+   "properties": {
+    "id": "node/13162305197",
+    "name": "SBR Tasty Dreams",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13162305197,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913266,
+     25.42584
+    ]
+   },
+   "properties": {
+    "id": "node/13192606212",
+    "name": "Amazing Bites",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13192606212,
+    "openingHours": "Mo-Su,PH 10:00-22:00+",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.842403,
+     25.466437
+    ]
+   },
+   "properties": {
+    "id": "node/13240523957",
+    "name": "The Skyee 11",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13240523957,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.928337,
+     25.419908
+    ]
+   },
+   "properties": {
+    "id": "node/13266416586",
+    "name": "Union Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 13266416586,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.945193,
+     25.423549
+    ]
+   },
+   "properties": {
+    "id": "node/13362166857",
+    "name": "Diamond Resort Ring",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 13362166857,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832953,
+     25.450182
+    ]
+   },
+   "properties": {
+    "id": "node/13665066998",
+    "name": "Karnataka Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 13665066998,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83551,
+     25.455991
+    ]
+   },
+   "properties": {
+    "id": "node/13706028949",
+    "name": "Costa",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 13706028949,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835501,
+     25.455706
+    ]
+   },
+   "properties": {
+    "id": "node/13706028952",
+    "name": "Rectizza & Co.",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13706028952,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835562,
+     25.455322
+    ]
+   },
+   "properties": {
+    "id": "node/13706096376",
+    "name": "Cafyara",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 13706096376,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.827766,
+     25.45954
+    ]
+   },
+   "properties": {
+    "id": "node/13916908936",
+    "name": "Jai Shree Mahakal Bati Chokha",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13916908936,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.80782,
+     25.439902
+    ]
+   },
+   "properties": {
+    "id": "node/13988414379",
+    "name": "HP",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 13988414379,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.83063,
+     25.438578
+    ]
+   },
+   "properties": {
+    "id": "node/13988502705",
+    "name": "Md Ali Hotel",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13988502705,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830661,
+     25.438527
+    ]
+   },
+   "properties": {
+    "id": "node/13988502706",
+    "name": "Tabarrook Irani Sheermal",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13988502706,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.824078,
+     25.466981
+    ]
+   },
+   "properties": {
+    "id": "node/13990290313",
+    "name": "McDonald's",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 13990290313,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.855805,
+     25.525978
+    ]
+   },
+   "properties": {
+    "id": "node/14017855102",
+    "name": "Hostel near Hotel kalsa",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 14017855102,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.853563,
+     25.525559
+    ]
+   },
+   "properties": {
+    "id": "node/14017871301",
+    "name": "UNIQUE LIBRARY Shantipuram sector A",
+    "category": "library",
+    "osmType": "node",
+    "osmId": 14017871301,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.855686,
+     25.525904
+    ]
+   },
+   "properties": {
+    "id": "node/14018860501",
+    "name": "Hotel Triveni Kalash",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 14018860501,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.912816,
+     25.423369
+    ]
+   },
+   "properties": {
+    "id": "node/14082217750",
+    "name": "Red Stall Mast Samosa",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14082217750,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.917833,
+     25.419128
+    ]
+   },
+   "properties": {
+    "id": "node/14122495577",
+    "name": "SBI ATM",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 14122495577,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913345,
+     25.427059
+    ]
+   },
+   "properties": {
+    "id": "node/14206538736",
+    "name": "Mohit Kolkata Fulki Center",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14206538736,
+    "openingHours": "PH off",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.794916,
+     25.436633
+    ]
+   },
+   "properties": {
+    "id": "node/14288037401",
+    "name": "Lalu Sweet",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14288037401,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.794768,
+     25.436609
+    ]
+   },
+   "properties": {
+    "id": "node/14288038101",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 14288038101,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.91266,
+     25.423651
+    ]
+   },
+   "properties": {
+    "id": "node/14321428759",
+    "name": "Gupta Chat Corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14321428759,
+    "openingHours": "Mo-Su,PH 09:00+",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834127,
+     25.436866
+    ]
+   },
+   "properties": {
+    "id": "node/14380133123",
+    "name": "Hariram And Sons",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14380133123,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.926031,
+     25.421803
+    ]
+   },
+   "properties": {
+    "id": "node/14419741351",
+    "name": "Mama Chinese fast food corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14419741351,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.915367,
+     25.430299
+    ]
+   },
+   "properties": {
+    "id": "node/14419817380",
+    "name": "Govinda Lai Channa",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 14419817380,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.939723,
+     25.403396
+    ]
+   },
+   "properties": {
+    "id": "node/14465333724",
+    "name": "Indian Oil",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 14465333724,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.856393,
+     25.462207
+    ]
+   },
+   "properties": {
+    "id": "node/1717882833",
+    "name": "Punjab National Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 1717882833,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834644,
+     25.4527
+    ]
+   },
+   "properties": {
+    "id": "node/2037442060",
+    "name": "Hot Stuff",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2037442060,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836325,
+     25.450464
+    ]
+   },
+   "properties": {
+    "id": "node/2057700937",
+    "name": "McDonald's",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2057700937,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830455,
+     25.451027
+    ]
+   },
+   "properties": {
+    "id": "node/2062150300",
+    "name": "Axis Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2062150300,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865389,
+     25.462095
+    ]
+   },
+   "properties": {
+    "id": "node/2081816737",
+    "name": "Allahabad Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2081816737,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.845935,
+     25.461952
+    ]
+   },
+   "properties": {
+    "id": "node/2086232189",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2086232189,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834683,
+     25.450025
+    ]
+   },
+   "properties": {
+    "id": "node/2094902701",
+    "name": "Softy Corner",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2094902701,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.860091,
+     25.457244
+    ]
+   },
+   "properties": {
+    "id": "node/2121692163",
+    "name": "SAGAR RATNA",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2121692163,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.856902,
+     25.465718
+    ]
+   },
+   "properties": {
+    "id": "node/2129541744",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2129541744,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.86197,
+     25.465973
+    ]
+   },
+   "properties": {
+    "id": "node/2291258569",
+    "name": "SBI ATM",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2291258569,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.862945,
+     25.466971
+    ]
+   },
+   "properties": {
+    "id": "node/2291260193",
+    "name": "PNB ATM",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2291260193,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.826185,
+     25.461064
+    ]
+   },
+   "properties": {
+    "id": "node/2291269623",
+    "name": "SBI ATM",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 2291269623,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834675,
+     25.45394
+    ]
+   },
+   "properties": {
+    "id": "node/2317302904",
+    "name": "VILAS HOTEL",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 2317302904,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834819,
+     25.45399
+    ]
+   },
+   "properties": {
+    "id": "node/2317304791",
+    "name": "Bridges Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2317304791,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834923,
+     25.454238
+    ]
+   },
+   "properties": {
+    "id": "node/2317306744",
+    "name": "Tuck In",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2317306744,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.838631,
+     25.455556
+    ]
+   },
+   "properties": {
+    "id": "node/2317349974",
+    "name": "Hotel Regency",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 2317349974,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.841989,
+     25.454713
+    ]
+   },
+   "properties": {
+    "id": "node/2317361237",
+    "name": "LIC Guesthouse",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 2317361237,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868571,
+     25.463891
+    ]
+   },
+   "properties": {
+    "id": "node/2432944926",
+    "name": "Maurya Food shop",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 2432944926,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.858263,
+     25.438879
+    ]
+   },
+   "properties": {
+    "id": "node/4162224690",
+    "name": "indian oil",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 4162224690,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.857477,
+     25.438766
+    ]
+   },
+   "properties": {
+    "id": "node/4162234389",
+    "name": "sundaram guest house",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 4162234389,
+    "openingHours": "24/7",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859706,
+     25.439468
+    ]
+   },
+   "properties": {
+    "id": "node/4162241389",
+    "name": "parinay guest house",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 4162241389,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859572,
+     25.439449
+    ]
+   },
+   "properties": {
+    "id": "node/4162242289",
+    "name": "akansha garden",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 4162242289,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.85954,
+     25.439448
+    ]
+   },
+   "properties": {
+    "id": "node/4162242689",
+    "name": "akansha garden",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 4162242689,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.85821,
+     25.438977
+    ]
+   },
+   "properties": {
+    "id": "node/4168706490",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 4168706490,
+    "openingHours": "Mo-Sa 10:00-17:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.858549,
+     25.438996
+    ]
+   },
+   "properties": {
+    "id": "node/4172885300",
+    "name": "cyber cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 4172885300,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.86011,
+     25.439574
+    ]
+   },
+   "properties": {
+    "id": "node/4172925492",
+    "name": "kabab roll",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 4172925492,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869622,
+     25.430866
+    ]
+   },
+   "properties": {
+    "id": "node/4173346693",
+    "name": "kinara cafe",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 4173346693,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832325,
+     25.443373
+    ]
+   },
+   "properties": {
+    "id": "node/4179478413",
+    "name": "Hotel Arjun",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 4179478413,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.862415,
+     25.494339
+    ]
+   },
+   "properties": {
+    "id": "node/4770795661",
+    "name": "jungle canteen",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 4770795661,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864871,
+     25.492097
+    ]
+   },
+   "properties": {
+    "id": "node/4770795663",
+    "name": "VIJAYA BANK",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 4770795663,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.873837,
+     25.451378
+    ]
+   },
+   "properties": {
+    "id": "node/5496624424",
+    "name": "Night Food Market",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 5496624424,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.875954,
+     25.449232
+    ]
+   },
+   "properties": {
+    "id": "node/5496625024",
+    "name": "Hotel Ranjan",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 5496625024,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.873805,
+     25.450916
+    ]
+   },
+   "properties": {
+    "id": "node/5496673021",
+    "name": "Night Food Market",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 5496673021,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.828988,
+     25.430352
+    ]
+   },
+   "properties": {
+    "id": "node/6161150759",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 6161150759,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.828217,
+     25.430268
+    ]
+   },
+   "properties": {
+    "id": "node/6161150763",
+    "name": "Punjab National Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 6161150763,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.954992,
+     25.424473
+    ]
+   },
+   "properties": {
+    "id": "node/6204837287",
+    "name": "Prayag Dhaba",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 6204837287,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.842027,
+     25.440241
+    ]
+   },
+   "properties": {
+    "id": "node/6205283785",
+    "name": "Relax Inn",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 6205283785,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.824664,
+     25.453176
+    ]
+   },
+   "properties": {
+    "id": "node/6433492485",
+    "name": "Arora Guest House",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 6433492485,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.769897,
+     25.428711
+    ]
+   },
+   "properties": {
+    "id": "node/7036036460",
+    "name": "BH-5",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7036036460,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868293,
+     25.495199
+    ]
+   },
+   "properties": {
+    "id": "node/709660160",
+    "name": "MNNIT Hostel Area",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 709660160,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.862893,
+     25.498262
+    ]
+   },
+   "properties": {
+    "id": "node/7243304485",
+    "name": "तेलियरगंज पेट्रोल पंप",
+    "category": "fuel",
+    "osmType": "node",
+    "osmId": 7243304485,
+    "openingHours": "Mo-Su 09:00-20:59",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.862177,
+     25.494738
+    ]
+   },
+   "properties": {
+    "id": "node/7245022585",
+    "name": "भारतीय स्टेट बैंक",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 7245022585,
+    "openingHours": "Mo-Fr 10:00-16:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.839606,
+     25.449455
+    ]
+   },
+   "properties": {
+    "id": "node/7291538187",
+    "name": "KFC",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 7291538187,
+    "openingHours": "Mo-Su 11:00-23:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.956011,
+     25.424733
+    ]
+   },
+   "properties": {
+    "id": "node/7294235968",
+    "name": "Rahi Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 7294235968,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.910884,
+     25.409691
+    ]
+   },
+   "properties": {
+    "id": "node/7897319768",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 7897319768,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.909167,
+     25.411461
+    ]
+   },
+   "properties": {
+    "id": "node/7897397104",
+    "name": "Hostel 1",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7897397104,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.909474,
+     25.411046
+    ]
+   },
+   "properties": {
+    "id": "node/7897397105",
+    "name": "Hostel 2",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7897397105,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.90912,
+     25.410801
+    ]
+   },
+   "properties": {
+    "id": "node/7897397106",
+    "name": "Guest House",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7897397106,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.820274,
+     25.421626
+    ]
+   },
+   "properties": {
+    "id": "node/7944412357",
+    "name": "The Four Seasons",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7944412357,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.817285,
+     25.416584
+    ]
+   },
+   "properties": {
+    "id": "node/7965511876",
+    "name": "The Grand Garden",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7965511876,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.820409,
+     25.420793
+    ]
+   },
+   "properties": {
+    "id": "node/7965602387",
+    "name": "Eden Garden",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7965602387,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.820829,
+     25.42547
+    ]
+   },
+   "properties": {
+    "id": "node/7965602394",
+    "name": "Amber Palace",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 7965602394,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835317,
+     25.457584
+    ]
+   },
+   "properties": {
+    "id": "node/8639187610",
+    "name": "ICICI Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 8639187610,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.85631,
+     25.468469
+    ]
+   },
+   "properties": {
+    "id": "node/8688606767",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 8688606767,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.830918,
+     25.430474
+    ]
+   },
+   "properties": {
+    "id": "node/8894044295",
+    "name": "Pajawa Ramleela",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 8894044295,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874189,
+     25.454409
+    ]
+   },
+   "properties": {
+    "id": "node/8903940739",
+    "name": "madras hotel",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 8903940739,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.872212,
+     25.454777
+    ]
+   },
+   "properties": {
+    "id": "node/8903940740",
+    "name": "hotel grand",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 8903940740,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.867351,
+     25.454057
+    ]
+   },
+   "properties": {
+    "id": "node/8903940745",
+    "name": "SHIVAM CAFE",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8903940745,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.871937,
+     25.456276
+    ]
+   },
+   "properties": {
+    "id": "node/8903940753",
+    "name": "bablu ka burger",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940753,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874866,
+     25.454641
+    ]
+   },
+   "properties": {
+    "id": "node/8903940755",
+    "name": "shivam dhaba",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940755,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.873601,
+     25.455548
+    ]
+   },
+   "properties": {
+    "id": "node/8903940757",
+    "name": "manan k samose",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940757,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874698,
+     25.455548
+    ]
+   },
+   "properties": {
+    "id": "node/8903940760",
+    "name": "ajay dhaba",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940760,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.871095,
+     25.456101
+    ]
+   },
+   "properties": {
+    "id": "node/8903940764",
+    "name": "shaloo foods",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940764,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.873611,
+     25.457129
+    ]
+   },
+   "properties": {
+    "id": "node/8903940766",
+    "name": "sheenu chaat",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940766,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863373,
+     25.455452
+    ]
+   },
+   "properties": {
+    "id": "node/8903940777",
+    "name": "sanam cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8903940777,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863787,
+     25.456037
+    ]
+   },
+   "properties": {
+    "id": "node/8903940778",
+    "name": "vivek",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940778,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.873604,
+     25.451657
+    ]
+   },
+   "properties": {
+    "id": "node/8903940783",
+    "name": "akhil food",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940783,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.872032,
+     25.451572
+    ]
+   },
+   "properties": {
+    "id": "node/8903940784",
+    "name": "amitabh cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8903940784,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.872343,
+     25.451736
+    ]
+   },
+   "properties": {
+    "id": "node/8903940785",
+    "name": "star world cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8903940785,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874076,
+     25.451503
+    ]
+   },
+   "properties": {
+    "id": "node/8903940786",
+    "name": "ashwin khana",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940786,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.872655,
+     25.451238
+    ]
+   },
+   "properties": {
+    "id": "node/8903940787",
+    "name": "juli restaraunt",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940787,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.873783,
+     25.450604
+    ]
+   },
+   "properties": {
+    "id": "node/8903940788",
+    "name": "nilgiri cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8903940788,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874872,
+     25.450837
+    ]
+   },
+   "properties": {
+    "id": "node/8903940789",
+    "name": "SBI",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 8903940789,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.874612,
+     25.45018
+    ]
+   },
+   "properties": {
+    "id": "node/8903940791",
+    "name": "aradhana pizza",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8903940791,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.849708,
+     25.464491
+    ]
+   },
+   "properties": {
+    "id": "node/8906258405",
+    "name": "agnus",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8906258405,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.851402,
+     25.46314
+    ]
+   },
+   "properties": {
+    "id": "node/8906285867",
+    "name": "F1  FOOD CORNER",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8906285867,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.883004,
+     25.445633
+    ]
+   },
+   "properties": {
+    "id": "node/8911022714",
+    "name": "prayagraj cafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8911022714,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865107,
+     25.456866
+    ]
+   },
+   "properties": {
+    "id": "node/8911047440",
+    "name": "shkib",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911047440,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.861247,
+     25.448168
+    ]
+   },
+   "properties": {
+    "id": "node/8911056625",
+    "name": "sagar ratna",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911056625,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.861612,
+     25.448517
+    ]
+   },
+   "properties": {
+    "id": "node/8911088520",
+    "name": "murli ram",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8911088520,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863493,
+     25.457391
+    ]
+   },
+   "properties": {
+    "id": "node/8911088596",
+    "name": "lalta hotel",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 8911088596,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864523,
+     25.456746
+    ]
+   },
+   "properties": {
+    "id": "node/8911090413",
+    "name": "raj palace",
+    "category": "hotel",
+    "osmType": "node",
+    "osmId": 8911090413,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.858308,
+     25.448304
+    ]
+   },
+   "properties": {
+    "id": "node/8911091429",
+    "name": "nescafe",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 8911091429,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859488,
+     25.449985
+    ]
+   },
+   "properties": {
+    "id": "node/8911092644",
+    "name": "chinese special",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911092644,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859029,
+     25.448071
+    ]
+   },
+   "properties": {
+    "id": "node/8911094511",
+    "name": "Allahabad Bank",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 8911094511,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.862646,
+     25.449896
+    ]
+   },
+   "properties": {
+    "id": "node/8911094512",
+    "name": "maharani  zayka",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911094512,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.85683,
+     25.458702
+    ]
+   },
+   "properties": {
+    "id": "node/8911103623",
+    "name": "balaji",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911103623,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.858728,
+     25.458673
+    ]
+   },
+   "properties": {
+    "id": "node/8911103624",
+    "name": "ramada",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911103624,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.859889,
+     25.456564
+    ]
+   },
+   "properties": {
+    "id": "node/8911105615",
+    "name": "kahna shyam",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911105615,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865868,
+     25.456723
+    ]
+   },
+   "properties": {
+    "id": "node/8911106440",
+    "name": "bank of jhaplu",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 8911106440,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.856296,
+     25.457187
+    ]
+   },
+   "properties": {
+    "id": "node/8911106817",
+    "name": "MAN LUBHAVNI",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 8911106817,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864242,
+     25.457506
+    ]
+   },
+   "properties": {
+    "id": "node/8911110110",
+    "name": "munuwar rana",
+    "category": "bank",
+    "osmType": "node",
+    "osmId": 8911110110,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868242,
+     25.403332
+    ]
+   },
+   "properties": {
+    "id": "node/9505124954",
+    "name": "Forty Wings",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 9505124954,
+    "openingHours": "Mo-Su 10:00-21:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.869193,
+     25.402939
+    ]
+   },
+   "properties": {
+    "id": "node/9509527823",
+    "name": "Kadir Sweets",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 9509527823,
+    "openingHours": "PH,Mo-Su 08:00-20:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.86748,
+     25.407155
+    ]
+   },
+   "properties": {
+    "id": "node/9513570502",
+    "name": "Shaam Restaurant",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 9513570502,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864543,
+     25.492171
+    ]
+   },
+   "properties": {
+    "id": "node/9815178869",
+    "name": "CAFE 96",
+    "category": "cafe",
+    "osmType": "node",
+    "osmId": 9815178869,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.870248,
+     25.402615
+    ]
+   },
+   "properties": {
+    "id": "node/9857144048",
+    "name": "Alveena Food City",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 9857144048,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834824,
+     25.454757
+    ]
+   },
+   "properties": {
+    "id": "node/9994378775",
+    "name": "Burger King",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 9994378775,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832307,
+     25.45035
+    ]
+   },
+   "properties": {
+    "id": "node/9994673651",
+    "name": "Kamdhenu Sweets",
+    "category": "restaurant",
+    "osmType": "node",
+    "osmId": 9994673651,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864005,
+     25.392568
+    ]
+   },
+   "properties": {
+    "id": "way/1095117938",
+    "name": "Indian Oil",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1095117938,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.829156,
+     25.451509
+    ]
+   },
+   "properties": {
+    "id": "way/1098721355",
+    "name": "Hotel Harsh Ananda",
     "category": "hotel",
     "osmType": "way",
-    "osmId": "sample-ghat-approach-hotel",
+    "osmId": 1098721355,
     "openingHours": null,
-    "lit": "yes",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834572,
+     25.452425
+    ]
+   },
+   "properties": {
+    "id": "way/1103086065",
+    "name": "HP",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1103086065,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.872973,
+     25.404092
+    ]
+   },
+   "properties": {
+    "id": "way/1103710554",
+    "name": "HP",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1103710554,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.856275,
+     25.414427
+    ]
+   },
+   "properties": {
+    "id": "way/1105119962",
+    "name": "Indian Oil",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1105119962,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864047,
+     25.390162
+    ]
+   },
+   "properties": {
+    "id": "way/1105719038",
+    "name": "Union Bank of India",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1105719038,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868671,
+     25.402936
+    ]
+   },
+   "properties": {
+    "id": "way/1117523627",
+    "name": "360 Food Park",
+    "category": "restaurant",
+    "osmType": "way",
+    "osmId": 1117523627,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833286,
+     25.460561
+    ]
+   },
+   "properties": {
+    "id": "way/1119299435",
+    "name": "The Legend Hotel",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 1119299435,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.756636,
+     25.394919
+    ]
+   },
+   "properties": {
+    "id": "way/1123519940",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1123519940,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.781235,
+     25.425919
+    ]
+   },
+   "properties": {
+    "id": "way/1155944909",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1155944909,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.787889,
+     25.42911
+    ]
+   },
+   "properties": {
+    "id": "way/1174151079",
+    "name": "Bharat Petroleum",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1174151079,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863377,
+     25.390668
+    ]
+   },
+   "properties": {
+    "id": "way/1188022091",
+    "name": "Yadav Mishthan Bhandar",
+    "category": "restaurant",
+    "osmType": "way",
+    "osmId": 1188022091,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.872093,
+     25.466054
+    ]
+   },
+   "properties": {
+    "id": "way/1257925465",
+    "name": "Mirchi Restaurant",
+    "category": "restaurant",
+    "osmType": "way",
+    "osmId": 1257925465,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863968,
+     25.390325
+    ]
+   },
+   "properties": {
+    "id": "way/1285054642",
+    "name": "Canara Bank",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1285054642,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833989,
+     25.356163
+    ]
+   },
+   "properties": {
+    "id": "way/1300417128",
+    "name": "Indian Oil",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1300417128,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.864697,
+     25.389291
+    ]
+   },
+   "properties": {
+    "id": "way/1300920904",
+    "name": "HP",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1300920904,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.913934,
+     25.428545
+    ]
+   },
+   "properties": {
+    "id": "way/1329065140",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1329065140,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.930172,
+     25.422728
+    ]
+   },
+   "properties": {
+    "id": "way/1329065143",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1329065143,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.910185,
+     25.427913
+    ]
+   },
+   "properties": {
+    "id": "way/1329422202",
+    "name": "Maharaja Dosa",
+    "category": "restaurant",
+    "osmType": "way",
+    "osmId": 1329422202,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.911889,
+     25.429271
+    ]
+   },
+   "properties": {
+    "id": "way/1329465339",
+    "name": "Bank of India",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1329465339,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.911514,
+     25.429202
+    ]
+   },
+   "properties": {
+    "id": "way/1329465340",
+    "name": "Bank of Baroda",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1329465340,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.912386,
+     25.425915
+    ]
+   },
+   "properties": {
+    "id": "way/1329465351",
+    "name": "Chai Sutta Bar",
+    "category": "cafe",
+    "osmType": "way",
+    "osmId": 1329465351,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.919774,
+     25.426672
+    ]
+   },
+   "properties": {
+    "id": "way/1332846647",
+    "name": "Indian Bank",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 1332846647,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.833033,
+     25.455499
+    ]
+   },
+   "properties": {
+    "id": "way/1381609934",
+    "name": "Rosewood Hotel & Banquet",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 1381609934,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.951831,
+     25.424946
+    ]
+   },
+   "properties": {
+    "id": "way/1389441025",
+    "name": "HP",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1389441025,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.843862,
+     25.412424
+    ]
+   },
+   "properties": {
+    "id": "way/1394085359",
+    "name": "Bharat Petroleum",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 1394085359,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.832782,
+     25.449478
+    ]
+   },
+   "properties": {
+    "id": "way/195795155",
+    "name": "Hotel Kanha Shyam",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 195795155,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836618,
+     25.449481
+    ]
+   },
+   "properties": {
+    "id": "way/198118098",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 198118098,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.837721,
+     25.452985
+    ]
+   },
+   "properties": {
+    "id": "way/198119988",
+    "name": "Blessing Guest House",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 198119988,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.847723,
+     25.449216
+    ]
+   },
+   "properties": {
+    "id": "way/205563732",
+    "name": "Shiv Vatika Marriage Hall",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 205563732,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.858181,
+     25.444027
+    ]
+   },
+   "properties": {
+    "id": "way/230027888",
+    "name": "Petrol Pump",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 230027888,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.868367,
+     25.463061
+    ]
+   },
+   "properties": {
+    "id": "way/235349741",
+    "name": "Milan Yadav",
+    "category": "restaurant",
+    "osmType": "way",
+    "osmId": 235349741,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.865798,
+     25.458449
+    ]
+   },
+   "properties": {
+    "id": "way/628136946",
+    "name": "Kundan Guest House",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 628136946,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.831768,
+     25.430182
+    ]
+   },
+   "properties": {
+    "id": "way/657862447",
+    "name": "Bharat Petrolium",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 657862447,
+    "openingHours": "Mo-Su 08:00-22:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.82721,
+     25.431067
+    ]
+   },
+   "properties": {
+    "id": "way/657862448",
+    "name": "Hindustan Petroleum",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 657862448,
+    "openingHours": "Mo-Su 08:00-22:00",
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.834301,
+     25.450101
+    ]
+   },
+   "properties": {
+    "id": "way/781941978",
+    "name": "Indian Oil",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 781941978,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.787771,
+     25.43051
+    ]
+   },
+   "properties": {
+    "id": "way/786907443",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 786907443,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.828916,
+     25.455584
+    ]
+   },
+   "properties": {
+    "id": "way/806290654",
+    "name": "Petrol Pump",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 806290654,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.835436,
+     25.455252
+    ]
+   },
+   "properties": {
+    "id": "way/807051472",
+    "name": "Bharat Petroleum",
+    "category": "fuel",
+    "osmType": "way",
+    "osmId": 807051472,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.863181,
+     25.468207
+    ]
+   },
+   "properties": {
+    "id": "way/807059355",
+    "name": "Allahabad University Girls Hostel",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 807059355,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.776883,
+     25.435136
+    ]
+   },
+   "properties": {
+    "id": "way/841671846",
+    "name": "HDFC Bank",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 841671846,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.776225,
+     25.435655
+    ]
+   },
+   "properties": {
+    "id": "way/870720141",
+    "name": "State Bank of India",
+    "category": "bank",
+    "osmType": "way",
+    "osmId": 870720141,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.85121,
+     25.453899
+    ]
+   },
+   "properties": {
+    "id": "way/917697455",
+    "name": "Suvidha Girls Hostel",
+    "category": "hotel",
+    "osmType": "way",
+    "osmId": 917697455,
+    "openingHours": null,
+    "lit": null,
+    "priceBand": null,
+    "verifiedAt": "2026-12-15"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.836772,
+     25.454744
+    ]
+   },
+   "properties": {
+    "id": "way/917870506",
+    "name": "Annies Cafe",
+    "category": "cafe",
+    "osmType": "way",
+    "osmId": 917870506,
+    "openingHours": null,
+    "lit": null,
     "priceBand": null,
     "verifiedAt": "2026-12-15"
    }

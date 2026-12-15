@@ -1,17 +1,4395 @@
 {
-  "version": 0.6,
-  "generator": "colored_location committed SAMPLE snapshot (hand anchors; replace via scripts/fetch-snapshot.mjs)",
-  "osm3s": {
-    "timestamp_osm_base": null,
-    "copyright": "Sample anchors hand-placed for pipeline validation; not an OSM export."
+ "version": 0.6,
+ "generator": "colored_location fetch-snapshot.mjs",
+ "osm3s": {
+  "timestamp_osm_base": "2026-12-15T11:25:29Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "elements": [
+  {
+   "type": "node",
+   "id": 4172885300,
+   "lat": 25.4389955,
+   "lon": 81.8585493,
+   "tags": {
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "cyber cafe"
+   }
   },
-  "elements": [
-    { "type": "node", "id": "sample-iiita-library", "lat": 25.4278, "lon": 81.7713, "tags": { "name": "IIIT-A Central Library (sample anchor)", "amenity": "library" } },
-    { "type": "node", "id": "sample-iiita-cafe", "lat": 25.4286, "lon": 81.7698, "tags": { "name": "Campus cafe (sample anchor)", "amenity": "cafe", "opening_hours": "Mo-Su 08:00-22:00" } },
-    { "type": "node", "id": "sample-jhalwa-food", "lat": 25.451, "lon": 81.782, "tags": { "name": "Jhalwa market eatery (sample anchor)", "amenity": "restaurant", "lit": "yes" } },
-    { "type": "node", "id": "sample-civil-lines-bank", "lat": 25.455, "lon": 81.838, "tags": { "name": "Civil Lines bank (sample anchor)", "amenity": "bank" } },
-    { "type": "way", "id": "sample-ghat-approach-hotel", "center": { "lat": 25.442, "lon": 81.848 }, "tags": { "name": "Ghat approach hotel (sample anchor)", "tourism": "hotel", "lit": "yes" } },
-    { "type": "node", "id": "sample-outside-bbox", "lat": 26.85, "lon": 80.91, "tags": { "name": "Lucknow (must be filtered out)", "amenity": "cafe" } },
-    { "type": "node", "id": "sample-unnamed", "lat": 25.44, "lon": 81.83, "tags": { "amenity": "cafe" } }
-  ]
+  {
+   "type": "node",
+   "id": 4770795661,
+   "lat": 25.4943395,
+   "lon": 81.8624154,
+   "tags": {
+    "amenity": "cafe",
+    "name": "jungle canteen"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940745,
+   "lat": 25.4540569,
+   "lon": 81.8673507,
+   "tags": {
+    "amenity": "cafe",
+    "name": "SHIVAM CAFE"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940777,
+   "lat": 25.4554516,
+   "lon": 81.8633732,
+   "tags": {
+    "amenity": "cafe",
+    "name": "sanam cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940784,
+   "lat": 25.4515721,
+   "lon": 81.8720321,
+   "tags": {
+    "amenity": "cafe",
+    "name": "amitabh cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940785,
+   "lat": 25.4517357,
+   "lon": 81.8723434,
+   "tags": {
+    "amenity": "cafe",
+    "name": "star world cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940788,
+   "lat": 25.4506044,
+   "lon": 81.8737826,
+   "tags": {
+    "amenity": "cafe",
+    "name": "nilgiri cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911022714,
+   "lat": 25.4456327,
+   "lon": 81.8830037,
+   "tags": {
+    "amenity": "cafe",
+    "name": "prayagraj cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911088520,
+   "lat": 25.4485167,
+   "lon": 81.8616121,
+   "tags": {
+    "amenity": "cafe",
+    "name": "murli ram"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911091429,
+   "lat": 25.4483036,
+   "lon": 81.8583077,
+   "tags": {
+    "amenity": "cafe",
+    "name": "nescafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9815178869,
+   "lat": 25.4921714,
+   "lon": 81.8645434,
+   "tags": {
+    "amenity": "cafe",
+    "name": "CAFE 96"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10678767219,
+   "lat": 25.4547275,
+   "lon": 81.8334642,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Old School Cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10839020073,
+   "lat": 25.4524789,
+   "lon": 81.8369485,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211004",
+    "addr:street": "Civil Lines",
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694614027,
+   "lat": 25.46223,
+   "lon": 81.8408364,
+   "tags": {
+    "amenity": "cafe",
+    "name": "SUVISTO SHAKES"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720464,
+   "lat": 25.463838,
+   "lon": 81.859026,
+   "tags": {
+    "amenity": "cafe",
+    "name": "MAHI CAFE"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11921491634,
+   "lat": 25.4554364,
+   "lon": 81.8346715,
+   "tags": {
+    "amenity": "cafe",
+    "level": "0",
+    "name": "Rasna Buzz",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12179536471,
+   "lat": 25.4526592,
+   "lon": 81.8340924,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12330752381,
+   "lat": 25.4259102,
+   "lon": 81.9123865,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Chai Sutta Bar",
+    "outdoor_seating": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12712724786,
+   "lat": 25.4554291,
+   "lon": 81.8358178,
+   "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Kulhad Coffee Cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12826042436,
+   "lat": 25.455753,
+   "lon": 81.8358156,
+   "tags": {
+    "amenity": "cafe",
+    "name": "Caffe Americanos"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13075484875,
+   "lat": 25.4539913,
+   "lon": 81.8292113,
+   "tags": {
+    "amenity": "cafe",
+    "brand": "Barista",
+    "brand:wikidata": "Q644735",
+    "cuisine": "coffee_shop",
+    "name": "Barista",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13706028949,
+   "lat": 25.455991,
+   "lon": 81.8355098,
+   "tags": {
+    "addr:floor": "G",
+    "amenity": "cafe",
+    "brand": "Costa",
+    "brand:wikidata": "Q608845",
+    "check_date": "2026-04-04",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "Costa",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13706096376,
+   "lat": 25.455322,
+   "lon": 81.8355619,
+   "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-04-04",
+    "cuisine": "coffee_shop",
+    "level": "1",
+    "name": "Cafyara",
+    "outdoor_seating": "no"
+   }
+  },
+  {
+   "type": "way",
+   "id": 917870506,
+   "center": {
+    "lat": 25.4547436,
+    "lon": 81.8367723
+   },
+   "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "burger;coffee_shop;chinese;breakfast",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "internet_access:fee": "yes",
+    "name": "Annies Cafe",
+    "outdoor_seating": "no"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1329465351,
+   "center": {
+    "lat": 25.4259154,
+    "lon": 81.9123864
+   },
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Chai Sutta Bar",
+    "outdoor_seating": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2037442060,
+   "lat": 25.4527005,
+   "lon": 81.8346442,
+   "tags": {
+    "addr:housenumber": "15B Elgin Road",
+    "addr:postcode": "211001",
+    "amenity": "restaurant",
+    "name": "Hot Stuff"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2057700937,
+   "lat": 25.4504642,
+   "lon": 81.8363247,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:ur": "مکڈونلڈز",
+    "brand:wikidata": "Q38076",
+    "brand:wikipedia": "en:McDonald's",
+    "brand:wikipedia:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "brand:wikipedia:ur": "مکڈونلڈز",
+    "cuisine": "burger",
+    "level": "1-2",
+    "name": "McDonald's",
+    "name:pa": "ਮੈਕਡੋਨਲਡ’ਜ਼",
+    "name:ur": "مکڈونلڈز",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2094902701,
+   "lat": 25.4500252,
+   "lon": 81.8346828,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "ice_cream",
+    "name": "Softy Corner"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2121692163,
+   "lat": 25.4572438,
+   "lon": 81.8600908,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "SAGAR RATNA"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2317304791,
+   "lat": 25.4539899,
+   "lon": 81.8348188,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Bridges Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2317306744,
+   "lat": 25.454238,
+   "lon": 81.834923,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Tuck In"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2432944926,
+   "lat": 25.4638906,
+   "lon": 81.8685714,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Maurya Food shop"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4172925492,
+   "lat": 25.4395737,
+   "lon": 81.8601102,
+   "tags": {
+    "addr:street": "new bairhana",
+    "amenity": "fast_food",
+    "name": "kabab roll"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4173346693,
+   "lat": 25.4308661,
+   "lon": 81.8696222,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "kinara cafe"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5496624424,
+   "lat": 25.4513777,
+   "lon": 81.8738372,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Night Food Market"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5496673021,
+   "lat": 25.4509157,
+   "lon": 81.8738052,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Night Food Market"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6204837287,
+   "lat": 25.4244733,
+   "lon": 81.9549917,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Prayag Dhaba"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7291538187,
+   "lat": 25.4494547,
+   "lon": 81.8396055,
+   "tags": {
+    "addr:housenumber": "229/71",
+    "addr:postcode": "211001",
+    "addr:street": "MG Marg",
+    "air_conditioning": "yes",
+    "alt_name": "Kentucky Fried Chicken",
+    "alt_name:en": "Kentucky Fried Chicken",
+    "alt_name:hi": "केंटुकी फ्राइड चिकन",
+    "alt_name:pa": "ਕੈਂਟੁਕੀ ਫ੍ਰਾਈਡ ਚਿਕਨ",
+    "alt_name:pnb": "کینٹکی فرائیڈ چکن",
+    "alt_name:ur": "کینٹکی فرائیڈ چکن",
+    "amenity": "fast_food",
+    "brand": "KFC",
+    "brand:en": "KFC",
+    "brand:hi": "केएफसी",
+    "brand:pa": "ਕੇਐਫਸੀ",
+    "brand:pnb": "کے ایف سی",
+    "brand:ur": "کے ایف سی",
+    "brand:wikidata": "Q524757",
+    "cuisine": "chicken",
+    "level": "0-1",
+    "name": "KFC",
+    "name:en": "KFC",
+    "name:hi": "केएफसी",
+    "name:pa": "ਕੇਐਫਸੀ",
+    "name:pnb": "کے ایف سی",
+    "name:ur": "کے ایف سی",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+91 532 339 9444",
+    "takeaway": "yes",
+    "website": "https://online.kfc.co.in/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7294235968,
+   "lat": 25.4247331,
+   "lon": 81.9560108,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian;chinese",
+    "name": "Rahi Restaurant",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940753,
+   "lat": 25.4562764,
+   "lon": 81.8719369,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "bablu ka burger"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940755,
+   "lat": 25.4546405,
+   "lon": 81.8748663,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "shivam dhaba"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940757,
+   "lat": 25.4555483,
+   "lon": 81.8736007,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "manan k samose"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940760,
+   "lat": 25.4555483,
+   "lon": 81.8746979,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "ajay dhaba"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940764,
+   "lat": 25.4561013,
+   "lon": 81.8710948,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "shaloo foods"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940766,
+   "lat": 25.4571289,
+   "lon": 81.8736109,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "sheenu chaat"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940778,
+   "lat": 25.4560368,
+   "lon": 81.8637866,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "vivek"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940783,
+   "lat": 25.4516574,
+   "lon": 81.873604,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "akhil food"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940786,
+   "lat": 25.451503,
+   "lon": 81.8740761,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "ashwin khana"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940787,
+   "lat": 25.4512381,
+   "lon": 81.8726547,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "juli restaraunt"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940791,
+   "lat": 25.4501805,
+   "lon": 81.8746119,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "aradhana pizza"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8906258405,
+   "lat": 25.4644911,
+   "lon": 81.8497076,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "agnus"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8906285867,
+   "lat": 25.4631397,
+   "lon": 81.8514024,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "F1  FOOD CORNER"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911047440,
+   "lat": 25.4568659,
+   "lon": 81.8651072,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "shkib"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911056625,
+   "lat": 25.448168,
+   "lon": 81.8612474,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "sagar ratna"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911092644,
+   "lat": 25.4499854,
+   "lon": 81.8594878,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "chinese special"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911094512,
+   "lat": 25.4498963,
+   "lon": 81.8626464,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "maharani  zayka"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911103623,
+   "lat": 25.4587024,
+   "lon": 81.8568297,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "balaji"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911103624,
+   "lat": 25.458673,
+   "lon": 81.8587279,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "ramada"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911105615,
+   "lat": 25.4565644,
+   "lon": 81.8598892,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "kahna shyam"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911106817,
+   "lat": 25.4571872,
+   "lon": 81.8562956,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "MAN LUBHAVNI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9505124954,
+   "lat": 25.4033317,
+   "lon": 81.8682416,
+   "tags": {
+    "amenity": "restaurant",
+    "level": "1",
+    "name": "Forty Wings",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9509527823,
+   "lat": 25.4029389,
+   "lon": 81.8691933,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Kadir Sweets",
+    "opening_hours": "PH,Mo-Su 08:00-20:00",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9513570502,
+   "lat": 25.4071555,
+   "lon": 81.8674795,
+   "tags": {
+    "amenity": "restaurant",
+    "level": "0",
+    "name": "Shaam Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9857144048,
+   "lat": 25.4026147,
+   "lon": 81.8702477,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chicken;kebab",
+    "diet:gluten_free": "limited",
+    "diet:halal": "only",
+    "diet:non-vegetarian": "yes",
+    "diet:sugar_free": "only",
+    "diet:vegan": "no",
+    "diet:vegetarian": "no",
+    "name": "Alveena Food City",
+    "organic": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9994378775,
+   "lat": 25.4547575,
+   "lon": 81.8348243,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "Burger King",
+    "brand:wikidata": "Q177054",
+    "cuisine": "burger",
+    "level": "0",
+    "name": "Burger King",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 9994673651,
+   "lat": 25.45035,
+   "lon": 81.8323071,
+   "tags": {
+    "amenity": "fast_food",
+    "diet:vegetarian": "yes",
+    "name": "Kamdhenu Sweets"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10023544803,
+   "lat": 25.3907765,
+   "lon": 81.8627541,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian;chinese",
+    "delivery": "yes",
+    "name": "Sethi Punjabi Dhaba",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10026163533,
+   "lat": 25.4016604,
+   "lon": 81.8692986,
+   "tags": {
+    "addr:city": "Naini",
+    "addr:postcode": "211008",
+    "addr:street": "Arail Road",
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "diet:milk_tea": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Kushwaha Sweets And Namkeen"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10095115381,
+   "lat": 25.4505795,
+   "lon": 81.8304807,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10095118195,
+   "lat": 25.4518973,
+   "lon": 81.8349147,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "regional",
+    "name": "Banarasi Chaat Bhandar"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10111022032,
+   "lat": 25.4026598,
+   "lon": 81.8686437,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Busybee"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10153717487,
+   "lat": 25.4499169,
+   "lon": 81.8342057,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "level": "1",
+    "name": "Domino's",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10232411926,
+   "lat": 25.436335,
+   "lon": 81.8340632,
+   "tags": {
+    "amenity": "fast_food",
+    "diet:vegetarian": "yes",
+    "drive_through": "no",
+    "name": "Hari Ram & Sons"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10232414498,
+   "lat": 25.4364805,
+   "lon": 81.8340787,
+   "tags": {
+    "amenity": "fast_food",
+    "diet:vegetarian": "yes",
+    "drink:milk": "yes",
+    "name": "Shri Radhe Ras Kunj Sweet House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10628614566,
+   "lat": 25.3986363,
+   "lon": 81.8740825,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "american",
+    "name": "Burger Games"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10647829949,
+   "lat": 25.3985122,
+   "lon": 81.874378,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Amul"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10653988632,
+   "lat": 25.4110742,
+   "lon": 81.8429396,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Higgins IX CI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10660303619,
+   "lat": 25.3990652,
+   "lon": 81.8632979,
+   "tags": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "bar": "no",
+    "cuisine": "indian",
+    "diet:non-vegetarian": "yes",
+    "name": "Habib Hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10666054853,
+   "lat": 25.3998157,
+   "lon": 81.8670385,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Mishthi"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10678748594,
+   "lat": 25.451436,
+   "lon": 81.8324604,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "2A",
+    "addr:postcode": "211001",
+    "addr:street": "Strachey Road",
+    "amenity": "restaurant",
+    "cuisine": "indian;chinese",
+    "diet:vegetarian": "yes",
+    "name": "Bikanerwala",
+    "website": "https://bikanervala.com/pages/jmd-allahabad"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10678776549,
+   "lat": 25.4558061,
+   "lon": 81.8354896,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "brand:wikidata": "Q839466",
+    "cuisine": "pizza",
+    "name": "Domino's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10678776550,
+   "lat": 25.4559442,
+   "lon": 81.8355087,
+   "tags": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10800803726,
+   "lat": 25.4364995,
+   "lon": 81.8409951,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211003",
+    "addr:street": "Bahadurganj",
+    "amenity": "fast_food",
+    "name": "Pawan Namkeen"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10800975640,
+   "lat": 25.4364808,
+   "lon": 81.8410678,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211003",
+    "addr:street": "Bahadurganj",
+    "amenity": "fast_food",
+    "name": "Sulaki Lal Sri Nath & Sons"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10839103154,
+   "lat": 25.4530143,
+   "lon": 81.8367566,
+   "tags": {
+    "amenity": "fast_food",
+    "diet:vegetarian": "yes",
+    "level": "0",
+    "name": "Kamdhenu Confectionary"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10839107956,
+   "lat": 25.4525146,
+   "lon": 81.836957,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211004",
+    "addr:street": "Civil Lines",
+    "amenity": "fast_food",
+    "cuisine": "waffle",
+    "diet:vegetarian": "yes",
+    "name": "Belgian Waffle Co"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10894128861,
+   "lat": 25.455148,
+   "lon": 81.8374386,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211001",
+    "addr:street": "Tashkent Marg",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "no",
+    "cuisine": "indian",
+    "diet:gluten_free": "yes",
+    "diet:halal": "no",
+    "diet:lactose_free": "limited",
+    "diet:sugar_free": "yes",
+    "diet:vegan": "limited",
+    "diet:vegetarian": "yes",
+    "level": "0",
+    "name": "Curry Leaf",
+    "toilets": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10896850193,
+   "lat": 25.3797685,
+   "lon": 81.8461126,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "AGGRAHRI FAST FOOD"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10960138517,
+   "lat": 25.4646157,
+   "lon": 81.8665323,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Raj Sweets Shop"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10960143113,
+   "lat": 25.4641834,
+   "lon": 81.8653992,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "DEENA NATH CORNER"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11243031125,
+   "lat": 25.4519558,
+   "lon": 81.8349982,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Kailash Parbat"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11243066461,
+   "lat": 25.4520503,
+   "lon": 81.8352836,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "CHICAGO PIZZA"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11252077106,
+   "lat": 25.3940224,
+   "lon": 81.8609955,
+   "tags": {
+    "air_conditioning": "no",
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Banarasi Sweets"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11268665581,
+   "lat": 25.4065503,
+   "lon": 81.8679293,
+   "tags": {
+    "amenity": "restaurant",
+    "diet:gluten_free": "limited",
+    "diet:halal": "only",
+    "diet:lactose_free": "limited",
+    "diet:sugar_free": "limited",
+    "diet:vegan": "no",
+    "diet:vegetarian": "yes",
+    "level": "1",
+    "name": "Royal Castle",
+    "organic": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11425640226,
+   "lat": 25.4025606,
+   "lon": 81.8695416,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "New Zaika"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11438135776,
+   "lat": 25.4023521,
+   "lon": 81.8695444,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Al Zaika"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11482143880,
+   "lat": 25.4520481,
+   "lon": 81.8351929,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "juice",
+    "name": "Pehelwan Juice Corner"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720435,
+   "lat": 25.46547,
+   "lon": 81.8715912,
+   "tags": {
+    "amenity": "fast_food",
+    "description": "Tiffin Service also available",
+    "name": "Nirvana Foods"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720439,
+   "lat": 25.4642037,
+   "lon": 81.8697354,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza;burger;sandwich;coffee_shop",
+    "name": "Ratnasagar"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720443,
+   "lat": 25.4633995,
+   "lon": 81.8649332,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza;burger",
+    "name": "Hot Pizza Ace"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720444,
+   "lat": 25.4638403,
+   "lon": 81.8655001,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Abhi fast food corner"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720451,
+   "lat": 25.4623529,
+   "lon": 81.8663355,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Anjali Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11697121059,
+   "lat": 25.4463673,
+   "lon": 81.8521893,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "jaiswal dosa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11804311696,
+   "lat": 25.451402,
+   "lon": 81.8348756,
+   "tags": {
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211001",
+    "amenity": "restaurant",
+    "name": "Mela Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11915096815,
+   "lat": 25.4492806,
+   "lon": 81.8396079,
+   "tags": {
+    "addr:postcode": "211001",
+    "amenity": "restaurant",
+    "name": "Fika"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11919160489,
+   "lat": 25.3921262,
+   "lon": 81.8637123,
+   "tags": {
+    "amenity": "restaurant",
+    "level": "1",
+    "name": "The Indian Food Plaza"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11921510396,
+   "lat": 25.4555439,
+   "lon": 81.8341134,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Haldiram Bhujiawala"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11921511578,
+   "lat": 25.4555766,
+   "lon": 81.8340272,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "Subway",
+    "brand:wikidata": "Q244457",
+    "cuisine": "sandwich",
+    "level": "0",
+    "name": "Subway",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11921511579,
+   "lat": 25.4555771,
+   "lon": 81.8340099,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "pizza",
+    "name": "La Pino's Pizza"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11921533972,
+   "lat": 25.4552933,
+   "lon": 81.8350288,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "William John's Pizza",
+    "phone": "+91-9335956838",
+    "website": "https://www.williamjohnspizza.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11927501913,
+   "lat": 25.4310062,
+   "lon": 81.8035913,
+   "tags": {
+    "addr:city": "Allahabad",
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "133k/18b",
+    "addr:postcode": "211016",
+    "addr:street": "Rajroopur Road (60 feet Rd)",
+    "amenity": "restaurant",
+    "cuisine": "coffee_shop;pizza;burger;chinese;sandwich;pasta",
+    "diet:vegetarian": "yes",
+    "name": "CAFÉ 60 FEET",
+    "phone": "05323596226"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12045102168,
+   "lat": 25.3557289,
+   "lon": 81.8345556,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Baba Dhaba And Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12084555506,
+   "lat": 25.4520214,
+   "lon": 81.8325737,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Muktanand Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12093758286,
+   "lat": 25.4320255,
+   "lon": 81.8224764,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211003",
+    "addr:street": "Noorullah Road",
+    "air_conditioning": "yes",
+    "amenity": "fast_food",
+    "baby_feeding": "no",
+    "changing_table": "no",
+    "cuisine": "juice",
+    "indoor_seating": "yes",
+    "level": "0",
+    "name": "Pahalwan Juice Stuff",
+    "takeaway": "yes",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12094585049,
+   "lat": 25.4523915,
+   "lon": 81.8329197,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "28/8",
+    "addr:postcode": "211001",
+    "addr:street": "Strachey Road, Civil Lines",
+    "amenity": "restaurant",
+    "level": "0",
+    "name": "Pind Balluchi",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12105654526,
+   "lat": 25.4556441,
+   "lon": 81.8356801,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "name": "Basu's Kitchen"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12197415227,
+   "lat": 25.454654,
+   "lon": 81.8348355,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian;chinese",
+    "level": "0",
+    "name": "Aryan"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12321336610,
+   "lat": 25.4262616,
+   "lon": 81.9133776,
+   "tags": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "baby_feeding": "no",
+    "cuisine": "chinese;indian",
+    "level": "0",
+    "name": "Atulyam Restaurant",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "toilets:access": "customers",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12330752376,
+   "lat": 25.4279154,
+   "lon": 81.9101855,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Maharaja Dosa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12704270083,
+   "lat": 25.4297961,
+   "lon": 81.8315925,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "La Pino's"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12712764057,
+   "lat": 25.4554163,
+   "lon": 81.8358726,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Momo Castle"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12768666657,
+   "lat": 25.4512134,
+   "lon": 81.8308374,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese;indian",
+    "level": "0",
+    "name": "Shahenshah"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791712226,
+   "lat": 25.4368387,
+   "lon": 81.8340977,
+   "tags": {
+    "amenity": "fast_food",
+    "indoor_seating": "no",
+    "level": "0",
+    "name": "Mata Deen & Sons",
+    "takeaway": "only",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791712227,
+   "lat": 25.4369746,
+   "lon": 81.834237,
+   "tags": {
+    "amenity": "fast_food",
+    "changing_table": "no",
+    "cuisine": "indian",
+    "level": "0",
+    "name": "Nirala Mishthan Bhandar",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "toilets": "no",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791712229,
+   "lat": 25.4365342,
+   "lon": 81.8341758,
+   "tags": {
+    "amenity": "fast_food",
+    "level": "0",
+    "name": "Baba Chat Bhandar",
+    "outdoor_seating": "yes",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791819822,
+   "lat": 25.4553574,
+   "lon": 81.8354891,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Dilli-6"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12826072265,
+   "lat": 25.4553223,
+   "lon": 81.8357189,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "level": "0",
+    "name": "Dada Dosa Center",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12829690166,
+   "lat": 25.4530033,
+   "lon": 81.8326401,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "F-1",
+    "addr:postcode": "211001",
+    "addr:street": "Strachey Road, Civil Lines",
+    "amenity": "restaurant",
+    "cuisine": "indian;south_indian",
+    "level": "1",
+    "name": "Dosa Plaza"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12847158869,
+   "lat": 25.4313342,
+   "lon": 81.8260163,
+   "tags": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "changing_table": "no",
+    "cuisine": "asian;kebab",
+    "diet:halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "level": "0",
+    "name": "Ballimaran Nahari",
+    "takeaway": "yes",
+    "toilets:access": "customers",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12847177528,
+   "lat": 25.431192,
+   "lon": 81.8259007,
+   "tags": {
+    "amenity": "restaurant",
+    "baby_feeding": "no",
+    "changing_table": "no",
+    "cuisine": "asian;kebab",
+    "level": "0",
+    "name": "Changezi Point",
+    "toilets:wheelchair": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12862176250,
+   "lat": 25.4664267,
+   "lon": 81.8264073,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "indoor_seating": "no",
+    "name": "Baithak Cafe",
+    "takeaway": "yes",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12862183635,
+   "lat": 25.4662659,
+   "lon": 81.8265631,
+   "tags": {
+    "amenity": "fast_food",
+    "changing_table": "no",
+    "indoor_seating": "yes",
+    "level": "0",
+    "name": "Halt by default",
+    "takeaway": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12887128070,
+   "lat": 25.4307376,
+   "lon": 81.8194032,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "Domino's",
+    "cuisine": "pizza",
+    "indoor_seating": "yes",
+    "level": "0",
+    "name": "Domino's",
+    "takeaway": "yes",
+    "toilets": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12892331133,
+   "lat": 25.4283645,
+   "lon": 81.9135482,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Pal Baati Chokha Daal Chawal Corner"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12893777533,
+   "lat": 25.4265032,
+   "lon": 81.9133898,
+   "tags": {
+    "amenity": "fast_food",
+    "check_date:opening_hours": "2026-10-28",
+    "name": "BalaJi Fast Food and Restaurant",
+    "opening_hours": "Mo-Su,PH 12:00-22:00"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12895154334,
+   "lat": 25.426365,
+   "lon": 81.9151291,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Prayag (Yadav) Dosa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12915106710,
+   "lat": 25.4522138,
+   "lon": 81.8346037,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "indoor_seating": "no",
+    "name": "Rolla Rappa",
+    "takeaway": "only"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12917548513,
+   "lat": 25.4262437,
+   "lon": 81.9105094,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "King's Pizza Factory"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12917966002,
+   "lat": 25.428631,
+   "lon": 81.8287405,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Kamdhenu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12917966003,
+   "lat": 25.4281824,
+   "lon": 81.8285552,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "The Belgian Waffle Co."
+   }
+  },
+  {
+   "type": "node",
+   "id": 12944657854,
+   "lat": 25.426104,
+   "lon": 81.9167343,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Naveen Sweet House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13028181160,
+   "lat": 25.4670222,
+   "lon": 81.8250814,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Aahar Vihar"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13028353342,
+   "lat": 25.4317883,
+   "lon": 81.8235762,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Qadir Bukhsh Sweets"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13034049028,
+   "lat": 25.3905771,
+   "lon": 81.8636964,
+   "tags": {
+    "amenity": "restaurant",
+    "baby_feeding": "no",
+    "cuisine": "indian",
+    "level": "0",
+    "name": "The Dulcet Bakery Cafe & Restaurant",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13051385208,
+   "lat": 25.3973397,
+   "lon": 81.8643687,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211008",
+    "addr:street": "Mirzapur Road, Naini",
+    "amenity": "fast_food",
+    "cuisine": "burger",
+    "diet:chicken": "yes",
+    "diet:non-halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Burger Singh"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13056188406,
+   "lat": 25.4280293,
+   "lon": 81.9138368,
+   "tags": {
+    "amenity": "fast_food",
+    "check_date:opening_hours": "2025-12-19",
+    "cuisine": "sandwich",
+    "name": "Sangam Chinese Corner",
+    "opening_hours:signed": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13061995818,
+   "lat": 25.4498444,
+   "lon": 81.8336332,
+   "tags": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "level": "1-2",
+    "name": "Eden - Cafe by Connoisseur",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13064687695,
+   "lat": 25.4534634,
+   "lon": 81.832785,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211001",
+    "addr:street": "Lal Bahadur Shastri Marg",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:vegetarian": "yes",
+    "name": "Sankalp"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13064695535,
+   "lat": 25.4534497,
+   "lon": 81.8326597,
+   "tags": {
+    "amenity": "fast_food",
+    "diet:vegetarian": "yes",
+    "name": "Kamdhenu Sweets"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13075427034,
+   "lat": 25.4547887,
+   "lon": 81.8289926,
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Meals on Wheels"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076164112,
+   "lat": 25.4313168,
+   "lon": 81.8260587,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian;kebab",
+    "diet:halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "name": "Al-Ghausia Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076164125,
+   "lat": 25.4313048,
+   "lon": 81.8261118,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian;kebab",
+    "diet:halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "name": "Allahabad Kebab Paratha"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076170153,
+   "lat": 25.4317845,
+   "lon": 81.8242444,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "shawarma",
+    "diet:halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "name": "Orhan Shawarma House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076902923,
+   "lat": 25.4312581,
+   "lon": 81.8263757,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Dil Bahar Lassi House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076902924,
+   "lat": 25.4312654,
+   "lon": 81.8264106,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Best Lassi House"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13076918513,
+   "lat": 25.4312448,
+   "lon": 81.8263194,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "diet:halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "name": "Warsi Restaurant"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13159793201,
+   "lat": 25.4386983,
+   "lon": 81.8492198,
+   "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Tara Hotel Pure-Veg"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13162305197,
+   "lat": 25.4265028,
+   "lon": 81.9131373,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "SBR Tasty Dreams"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13192606212,
+   "lat": 25.42584,
+   "lon": 81.9132658,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Amazing Bites",
+    "opening_hours": "Mo-Su,PH 10:00-22:00+"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13240523957,
+   "lat": 25.4664372,
+   "lon": 81.842403,
+   "tags": {
+    "addr:city": "Allahabad",
+    "addr:district": "ALLAHABAD",
+    "addr:housenumber": "7B-8B",
+    "addr:postcode": "211002",
+    "addr:street": "Muir Road",
+    "amenity": "restaurant",
+    "diet:vegetarian": "yes",
+    "name": "The Skyee 11",
+    "opening_hours": "24/7",
+    "phone": "+919569927533"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13706028952,
+   "lat": 25.4557064,
+   "lon": 81.8355006,
+   "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-04-04",
+    "cuisine": "pizza",
+    "diet:vegetarian": "yes",
+    "level": "-1",
+    "name": "Rectizza & Co.",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:upi": "yes",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13916908936,
+   "lat": 25.4595395,
+   "lon": 81.8277662,
+   "tags": {
+    "addr:floor": "G",
+    "amenity": "restaurant",
+    "check_date": "2026-06-07",
+    "diet:vegetarian": "yes",
+    "internet_access": "no",
+    "level": "0",
+    "name": "Jai Shree Mahakal Bati Chokha",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13988502705,
+   "lat": 25.438578,
+   "lon": 81.8306295,
+   "tags": {
+    "addr:floor": "G",
+    "amenity": "restaurant",
+    "check_date": "2026-07-04",
+    "cuisine": "regional",
+    "diet:halal": "yes",
+    "diet:non-vegetarian": "yes",
+    "internet_access": "no",
+    "level": "0",
+    "name": "Md Ali Hotel",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13988502706,
+   "lat": 25.4385275,
+   "lon": 81.8306611,
+   "tags": {
+    "addr:floor": "G",
+    "amenity": "restaurant",
+    "check_date": "2026-07-04",
+    "internet_access": "no",
+    "level": "0",
+    "name": "Tabarrook Irani Sheermal",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13990290313,
+   "lat": 25.4669811,
+   "lon": 81.8240776,
+   "tags": {
+    "amenity": "fast_food",
+    "brand": "McDonald's",
+    "brand:wikidata": "Q38076",
+    "check_date": "2026-07-05",
+    "cuisine": "burger",
+    "name": "McDonald's",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14082217750,
+   "lat": 25.4233691,
+   "lon": 81.9128161,
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Red Stall Mast Samosa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14206538736,
+   "lat": 25.4270595,
+   "lon": 81.913345,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Mohit Kolkata Fulki Center",
+    "opening_hours": "PH off"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14288037401,
+   "lat": 25.4366334,
+   "lon": 81.7949157,
+   "tags": {
+    "addr:street": "30 Feet Road",
+    "amenity": "fast_food",
+    "check_date": "2026-10-16",
+    "name": "Lalu Sweet"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14321428759,
+   "lat": 25.4236512,
+   "lon": 81.9126602,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Gupta Chat Corner",
+    "opening_hours": "Mo-Su,PH 09:00+"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14380133123,
+   "lat": 25.4368659,
+   "lon": 81.8341274,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "indoor_seating": "no",
+    "name": "Hariram And Sons",
+    "takeaway": "yes"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14419741351,
+   "lat": 25.4218027,
+   "lon": 81.9260311,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "chinese",
+    "name": "Mama Chinese fast food corner"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14419817380,
+   "lat": 25.4302991,
+   "lon": 81.9153665,
+   "tags": {
+    "amenity": "fast_food",
+    "cuisine": "indian",
+    "name": "Govinda Lai Channa"
+   }
+  },
+  {
+   "type": "way",
+   "id": 235349741,
+   "center": {
+    "lat": 25.4630605,
+    "lon": 81.8683674
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "indian",
+    "name": "Milan Yadav"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1117523627,
+   "center": {
+    "lat": 25.4029357,
+    "lon": 81.8686707
+   },
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211008",
+    "addr:street": "Arail Mod, Naini",
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "360 Food Park"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1188022091,
+   "center": {
+    "lat": 25.3906683,
+    "lon": 81.8633766
+   },
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "Yadav Mishthan Bhandar"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1257925465,
+   "center": {
+    "lat": 25.4660544,
+    "lon": 81.8720926
+   },
+   "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza;burger;regional;coffee_shop;indian",
+    "diet:vegetarian": "yes",
+    "name": "Mirchi Restaurant"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1329422202,
+   "center": {
+    "lat": 25.4279132,
+    "lon": 81.910185
+   },
+   "tags": {
+    "amenity": "fast_food",
+    "building": "yes",
+    "name": "Maharaja Dosa"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720441,
+   "lat": 25.4634204,
+   "lon": 81.8694258,
+   "tags": {
+    "amenity": "library",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "Prakhar Library",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720450,
+   "lat": 25.4624131,
+   "lon": 81.8660854,
+   "tags": {
+    "amenity": "library",
+    "name": "Vinayak Digital Library"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12538749804,
+   "lat": 25.4927832,
+   "lon": 81.8640478,
+   "tags": {
+    "amenity": "library",
+    "internet_access": "wlan",
+    "name": "Central Library"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14017871301,
+   "lat": 25.525559,
+   "lon": 81.8535627,
+   "tags": {
+    "addr:housenumber": "1",
+    "addr:postcode": "211013",
+    "amenity": "library",
+    "name": "UNIQUE LIBRARY Shantipuram sector A"
+   }
+  },
+  {
+   "type": "node",
+   "id": 709660160,
+   "lat": 25.4951993,
+   "lon": 81.8682931,
+   "tags": {
+    "addr:postcode": "211004",
+    "building": "school",
+    "int_name": "MNIT",
+    "name": "MNNIT Hostel Area",
+    "source": "survey -- I live here",
+    "tourism": "hostel",
+    "website": "https://www.mnnit.ac.in/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2317302904,
+   "lat": 25.4539396,
+   "lon": 81.8346747,
+   "tags": {
+    "name": "VILAS HOTEL",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2317349974,
+   "lat": 25.455556,
+   "lon": 81.838631,
+   "tags": {
+    "name": "Hotel Regency",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2317361237,
+   "lat": 25.454713,
+   "lon": 81.841989,
+   "tags": {
+    "name": "LIC Guesthouse",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4162234389,
+   "lat": 25.4387665,
+   "lon": 81.8574766,
+   "tags": {
+    "addr:street": "new bairahana",
+    "name": "sundaram guest house",
+    "opening_hours": "24/7",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4162241389,
+   "lat": 25.4394682,
+   "lon": 81.8597057,
+   "tags": {
+    "addr:street": "new bairhana",
+    "name": "parinay guest house",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4162242289,
+   "lat": 25.4394485,
+   "lon": 81.8595725,
+   "tags": {
+    "addr:street": "new bairhana",
+    "name": "akansha garden",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4162242689,
+   "lat": 25.4394481,
+   "lon": 81.8595402,
+   "tags": {
+    "addr:street": "new bairhana",
+    "name": "akansha garden",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4179478413,
+   "lat": 25.4433729,
+   "lon": 81.8323249,
+   "tags": {
+    "name": "Hotel Arjun",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 5496625024,
+   "lat": 25.4492319,
+   "lon": 81.8759543,
+   "tags": {
+    "name": "Hotel Ranjan",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6205283785,
+   "lat": 25.4402407,
+   "lon": 81.8420266,
+   "tags": {
+    "name": "Relax Inn",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6433492485,
+   "lat": 25.4531758,
+   "lon": 81.8246641,
+   "tags": {
+    "name": "Arora Guest House",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7036036460,
+   "lat": 25.4287105,
+   "lon": 81.7698969,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:housenumber": "Devghat, Jhalwa",
+    "addr:postcode": "211015",
+    "addr:street": "IIITA Rd",
+    "description": "Hostel for Student Accomodation",
+    "guest_house": "hostel",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "BH-5",
+    "operator": "IIITA",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7897397104,
+   "lat": 25.411461,
+   "lon": 81.909167,
+   "tags": {
+    "guest_house": "hostel",
+    "name": "Hostel 1",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7897397105,
+   "lat": 25.4110457,
+   "lon": 81.909474,
+   "tags": {
+    "addr:postcode": "211019",
+    "guest_house": "hostel",
+    "name": "Hostel 2",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7897397106,
+   "lat": 25.4108005,
+   "lon": 81.9091196,
+   "tags": {
+    "addr:postcode": "211019",
+    "guest_house": "guest_house",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Guest House",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7944412357,
+   "lat": 25.4216264,
+   "lon": 81.8202743,
+   "tags": {
+    "name": "The Four Seasons",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7965511876,
+   "lat": 25.4165838,
+   "lon": 81.8172852,
+   "tags": {
+    "name": "The Grand Garden",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7965602387,
+   "lat": 25.4207927,
+   "lon": 81.8204095,
+   "tags": {
+    "name": "Eden Garden",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7965602394,
+   "lat": 25.4254697,
+   "lon": 81.8208286,
+   "tags": {
+    "name": "Amber Palace",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8894044295,
+   "lat": 25.4304735,
+   "lon": 81.8309181,
+   "tags": {
+    "name": "Pajawa Ramleela",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940739,
+   "lat": 25.4544088,
+   "lon": 81.8741893,
+   "tags": {
+    "name": "madras hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940740,
+   "lat": 25.454777,
+   "lon": 81.8722117,
+   "tags": {
+    "name": "hotel grand",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911088596,
+   "lat": 25.4573913,
+   "lon": 81.8634926,
+   "tags": {
+    "name": "lalta hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911090413,
+   "lat": 25.456746,
+   "lon": 81.8645229,
+   "tags": {
+    "name": "raj palace",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10896850147,
+   "lat": 25.3779679,
+   "lon": 81.8446092,
+   "tags": {
+    "name": "MY HOME",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694551484,
+   "lat": 25.4906146,
+   "lon": 81.8630773,
+   "tags": {
+    "name": "SWAMI VIVEKANANDA HOSTEL",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720448,
+   "lat": 25.4635352,
+   "lon": 81.8661171,
+   "tags": {
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "name": "SP Memorial Girls Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720466,
+   "lat": 25.4645386,
+   "lon": 81.8555646,
+   "tags": {
+    "name": "SIR SUNDER LAL HOSTEL",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12595679966,
+   "lat": 25.4511849,
+   "lon": 81.8221197,
+   "tags": {
+    "name": "HOTEL MILLENIUM INN",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12623251080,
+   "lat": 25.4507638,
+   "lon": 81.8348584,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Uttar Pradesh",
+    "addr:housenumber": "36 -B",
+    "addr:postcode": "211001",
+    "addr:street": "M.G. Marg",
+    "email": "myversevista@gmail.com",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Verse Vista",
+    "phone": "+91 9855510670",
+    "rooms": "7",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12652008661,
+   "lat": 25.4518766,
+   "lon": 81.8325179,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "2/1A, Near Bhagwan Ram Mandir, Civil Lines",
+    "addr:postcode": "211001",
+    "addr:street": "Stretchy Road",
+    "brand": "Zone by The Park Hotels",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Zone Connect by The Park",
+    "phone": "+915323509100",
+    "rooms": "40",
+    "tourism": "hotel",
+    "website": "https://www.zonebythepark.com/"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791177799,
+   "lat": 25.4646702,
+   "lon": 81.8287685,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "24/19D",
+    "addr:postcode": "211001",
+    "addr:street": "Sarojini Naidu Marg",
+    "brand": "Radisson",
+    "brand:wikidata": "Q1751979",
+    "name": "Radisson",
+    "tourism": "hotel",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-prayagraj"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12844677889,
+   "lat": 25.4502078,
+   "lon": 81.8304419,
+   "tags": {
+    "name": "Hotel Valentines",
+    "tourism": "hotel",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12847114011,
+   "lat": 25.4319533,
+   "lon": 81.8227736,
+   "tags": {
+    "name": "Madina Hotel",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13028266551,
+   "lat": 25.4669804,
+   "lon": 81.825448,
+   "tags": {
+    "name": "Darshan Inn",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13061995817,
+   "lat": 25.4498406,
+   "lon": 81.8336476,
+   "tags": {
+    "level": "0-3",
+    "name": "Hotel Samrat",
+    "stars": "3",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13077398248,
+   "lat": 25.4403179,
+   "lon": 81.8444582,
+   "tags": {
+    "name": "New Triveni Cottage",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13362166857,
+   "lat": 25.423549,
+   "lon": 81.9451927,
+   "tags": {
+    "brand": "Diamond Resorts",
+    "brand:wikidata": "Q5270905",
+    "name": "Diamond Resort Ring",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14017855102,
+   "lat": 25.5259784,
+   "lon": 81.8558053,
+   "tags": {
+    "name": "Hostel near Hotel kalsa",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14018860501,
+   "lat": 25.5259038,
+   "lon": 81.8556862,
+   "tags": {
+    "name": "Hotel Triveni Kalash",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 195795155,
+   "center": {
+    "lat": 25.4494781,
+    "lon": 81.8327824
+   },
+   "tags": {
+    "building": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "name": "Hotel Kanha Shyam",
+    "name:hi": "होटल कान्हा श्याम",
+    "phone": "+919792203853",
+    "tourism": "hotel",
+    "website": "https://www.hotelkanhashyam.com/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 198119988,
+   "center": {
+    "lat": 25.4529846,
+    "lon": 81.8377207
+   },
+   "tags": {
+    "name": "Blessing Guest House",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "way",
+   "id": 205563732,
+   "center": {
+    "lat": 25.4492158,
+    "lon": 81.8477228
+   },
+   "tags": {
+    "name": "Shiv Vatika Marriage Hall",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "way",
+   "id": 628136946,
+   "center": {
+    "lat": 25.4584494,
+    "lon": 81.8657979
+   },
+   "tags": {
+    "building": "yes",
+    "name": "Kundan Guest House",
+    "tourism": "guest_house"
+   }
+  },
+  {
+   "type": "way",
+   "id": 807059355,
+   "center": {
+    "lat": 25.4682066,
+    "lon": 81.8631812
+   },
+   "tags": {
+    "building": "yes",
+    "name": "Allahabad University Girls Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 917697455,
+   "center": {
+    "lat": 25.4538988,
+    "lon": 81.8512104
+   },
+   "tags": {
+    "building": "yes",
+    "name": "Suvidha Girls Hostel",
+    "tourism": "hostel"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1098721355,
+   "center": {
+    "lat": 25.4515087,
+    "lon": 81.8291557
+   },
+   "tags": {
+    "building": "yes",
+    "layer": "1",
+    "name": "Hotel Harsh Ananda",
+    "name:hi": "होटल हर्ष आनंद",
+    "phone": "+91-9984502097",
+    "tourism": "hotel",
+    "website": "http://www.hotelharshananda.com/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1119299435,
+   "center": {
+    "lat": 25.460561,
+    "lon": 81.8332865
+   },
+   "tags": {
+    "name": "The Legend Hotel",
+    "tourism": "hotel",
+    "website": "https://www.hotelthelegend.com/"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1381609934,
+   "center": {
+    "lat": 25.4554993,
+    "lon": 81.8330332
+   },
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211001",
+    "addr:street": "Strachey Road",
+    "level": "5",
+    "name": "Rosewood Hotel & Banquet",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "type": "node",
+   "id": 1717882833,
+   "lat": 25.4622069,
+   "lon": 81.8563931,
+   "tags": {
+    "amenity": "bank",
+    "brand:wikidata": "Q2743499",
+    "name": "Punjab National Bank",
+    "name:en": "Punjab National Bank",
+    "short_name": "PNB",
+    "website": "https://www.pnbindia.in",
+    "wikidata": "Q2743499",
+    "wikipedia": "en:Punjab National Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2062150300,
+   "lat": 25.4510273,
+   "lon": 81.8304552,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:housename": "Civil Station",
+    "addr:postcode": "211001",
+    "addr:street": "MG Marg, Civil Lines",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Civil Lines",
+    "brand": "Axis Bank",
+    "brand:wikidata": "Q2003549",
+    "level": "0",
+    "name": "Axis Bank",
+    "name:en": "Axis Bank",
+    "website": "https://www.axisbank.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2081816737,
+   "lat": 25.4620946,
+   "lon": 81.8653888,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand:wikidata": "Q2018840",
+    "name": "Allahabad Bank",
+    "name:en": "Allahabad Bank",
+    "website": "https://www.allahabadbank.in"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2086232189,
+   "lat": 25.4619518,
+   "lon": 81.8459346,
+   "tags": {
+    "amenity": "bank",
+    "brand:wikidata": "Q1340361",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2129541744,
+   "lat": 25.4657182,
+   "lon": 81.8569019,
+   "tags": {
+    "amenity": "bank",
+    "atm": "no",
+    "brand:wikidata": "Q1340361",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2291258569,
+   "lat": 25.465973,
+   "lon": 81.86197,
+   "tags": {
+    "amenity": "atm",
+    "brand": "State Bank of India",
+    "brand:en": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "SBI ATM",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "State Bank of India",
+    "operator:en": "State Bank of India",
+    "operator:wikidata": "Q1340361",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2291260193,
+   "lat": 25.466971,
+   "lon": 81.862945,
+   "tags": {
+    "amenity": "atm",
+    "name": "PNB ATM",
+    "operator": "Punjab National Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 2291269623,
+   "lat": 25.461064,
+   "lon": 81.826185,
+   "tags": {
+    "amenity": "atm",
+    "brand": "State Bank of India",
+    "brand:en": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "SBI ATM",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "State Bank of India",
+    "operator:en": "State Bank of India",
+    "operator:wikidata": "Q1340361",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4162224690,
+   "lat": 25.4388788,
+   "lon": 81.8582634,
+   "tags": {
+    "addr:street": "new bairhana",
+    "amenity": "fuel",
+    "name": "indian oil",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4168706490,
+   "lat": 25.4389773,
+   "lon": 81.8582096,
+   "tags": {
+    "addr:street": "new bairhana",
+    "amenity": "bank",
+    "brand:wikidata": "Q2003797",
+    "name": "Bank of Baroda",
+    "name:en": "Bank of Baroda",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "short_name": "BoB",
+    "website": "http://www.bankofbaroda.com"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4770795663,
+   "lat": 25.4920966,
+   "lon": 81.8648709,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "name": "VIJAYA BANK"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6161150759,
+   "lat": 25.4303516,
+   "lon": 81.8289879,
+   "tags": {
+    "addr:city": "Allahabad",
+    "amenity": "bank",
+    "atm": "no",
+    "branch": "Meerapur Allahabad",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "drive_through": "no",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 6161150763,
+   "lat": 25.4302684,
+   "lon": 81.8282172,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211003",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Meerapur, Allahabad",
+    "brand": "Punjab National Bank",
+    "brand:wikidata": "Q2743499",
+    "drive_through": "no",
+    "name": "Punjab National Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7243304485,
+   "lat": 25.4982624,
+   "lon": 81.8628931,
+   "tags": {
+    "addr:postcode": "211001",
+    "addr:street": "Teliyarganj",
+    "amenity": "fuel",
+    "name": "तेलियरगंज पेट्रोल पंप",
+    "name:en": "Teliarganj Petrol Pump",
+    "opening_hours": "Mo-Su 09:00-20:59"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7245022585,
+   "lat": 25.4947383,
+   "lon": 81.8621768,
+   "tags": {
+    "addr:postcode": "211004",
+    "addr:street": "Teliyarganj",
+    "amenity": "bank",
+    "name": "भारतीय स्टेट बैंक",
+    "name:en": "State Bank of India",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "operator": "State Bank of India"
+   }
+  },
+  {
+   "type": "node",
+   "id": 7897319768,
+   "lat": 25.4096906,
+   "lon": 81.9108845,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211019",
+    "amenity": "bank",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "brand:wikipedia": "en:Bank of Baroda",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8639187610,
+   "lat": 25.4575837,
+   "lon": 81.835317,
+   "tags": {
+    "addr:district": "Prayagraj",
+    "addr:housenumber": "56A & B",
+    "addr:place": "Civil Lines",
+    "addr:street": "Sardar Patel Marg",
+    "amenity": "bank",
+    "brand": "ICICI Bank",
+    "brand:wikidata": "Q1653258",
+    "brand:wikipedia": "en:ICICI Bank",
+    "name": "ICICI Bank",
+    "short_name": "ICICI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8688606767,
+   "lat": 25.4684687,
+   "lon": 81.8563101,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "brand:wikipedia": "en:Bank of Baroda",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8903940789,
+   "lat": 25.4508371,
+   "lon": 81.8748722,
+   "tags": {
+    "amenity": "bank",
+    "name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911094511,
+   "lat": 25.4480711,
+   "lon": 81.8590286,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Allahabad Bank",
+    "brand:wikidata": "Q2018840",
+    "brand:wikipedia": "en:Allahabad Bank",
+    "name": "Allahabad Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911106440,
+   "lat": 25.456723,
+   "lon": 81.8658677,
+   "tags": {
+    "amenity": "bank",
+    "name": "bank of jhaplu"
+   }
+  },
+  {
+   "type": "node",
+   "id": 8911110110,
+   "lat": 25.4575064,
+   "lon": 81.8642422,
+   "tags": {
+    "amenity": "bank",
+    "name": "munuwar rana"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10020519289,
+   "lat": 25.390893,
+   "lon": 81.8635954,
+   "tags": {
+    "amenity": "bank",
+    "branch": "Naini",
+    "brand": "Punjab National Bank",
+    "brand:wikidata": "Q2743499",
+    "flood_prone": "0",
+    "level": "0",
+    "name": "Punjab National Bank",
+    "phone": "18001802222"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10020544858,
+   "lat": 25.3907074,
+   "lon": 81.8636433,
+   "tags": {
+    "amenity": "bank",
+    "branch": "Naini",
+    "brand": "Bank of India",
+    "brand:wikidata": "Q2004439",
+    "name": "Bank of India"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10020552332,
+   "lat": 25.3921424,
+   "lon": 81.863717,
+   "tags": {
+    "air_conditioning": "yes",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Naini",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "level": "0",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10023377120,
+   "lat": 25.3880304,
+   "lon": 81.8659736,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "S.ME. Naini, Allahabad",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "name": "State Bank of India",
+    "phone": "1800112211",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10023496028,
+   "lat": 25.3900038,
+   "lon": 81.8634397,
+   "tags": {
+    "amenity": "atm",
+    "brand": "Punjab National Bank",
+    "brand:wikidata": "Q2743499",
+    "currency:INR": "yes",
+    "name": "Punjab National Bank",
+    "operator": "Punjab National Bank",
+    "operator:wikidata": "Q2743499"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10026154986,
+   "lat": 25.4016688,
+   "lon": 81.8693103,
+   "tags": {
+    "amenity": "atm",
+    "brand": "HDFC Bank",
+    "brand:en": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "HDFC Bank",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "HDFC Bank",
+    "operator:en": "HDFC Bank",
+    "operator:wikidata": "Q631047",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10026161155,
+   "lat": 25.4017337,
+   "lon": 81.8693735,
+   "tags": {
+    "amenity": "atm",
+    "brand": "State Bank of India",
+    "brand:en": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "State Bank of India",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "State Bank of India",
+    "operator:en": "State Bank of India",
+    "operator:wikidata": "Q1340361",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10031843478,
+   "lat": 25.4020271,
+   "lon": 81.8697262,
+   "tags": {
+    "amenity": "atm",
+    "brand": "HDFC Bank",
+    "brand:en": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "HDFC Bank",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "HDFC Bank",
+    "operator:en": "HDFC Bank",
+    "operator:wikidata": "Q631047",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10041110037,
+   "lat": 25.401167,
+   "lon": 81.8684867,
+   "tags": {
+    "amenity": "atm",
+    "brand": "State Bank of India",
+    "brand:en": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "State Bank of India",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "State Bank of India",
+    "operator:en": "State Bank of India",
+    "operator:wikidata": "Q1340361",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10060116290,
+   "lat": 25.4511585,
+   "lon": 81.8296072,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211001",
+    "addr:street": "MG Marg, Civil Lines",
+    "amenity": "bank",
+    "brand": "IDFC First Bank",
+    "brand:wikidata": "Q22031467",
+    "level": "1-2",
+    "name": "IDFC First Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10089009816,
+   "lat": 25.4497735,
+   "lon": 81.8362295,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Central Bank of India",
+    "brand:wikidata": "Q2007090",
+    "level": "0",
+    "name": "Central Bank of India"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10225005502,
+   "lat": 25.4507995,
+   "lon": 81.8331265,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211001",
+    "addr:street": "MG Marg, Civil Lines",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "MG Marg Branch",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10666073103,
+   "lat": 25.4013801,
+   "lon": 81.8691015,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "IDFC First Bank",
+    "brand:wikidata": "Q22031467",
+    "name": "IDFC First Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10800984541,
+   "lat": 25.4378512,
+   "lon": 81.8405429,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211003",
+    "addr:street": "Bahadurganj",
+    "amenity": "bank",
+    "branch": "Chowk",
+    "brand": "Union Bank of India",
+    "brand:wikidata": "Q2004078",
+    "name": "Union Bank of India"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10801005117,
+   "lat": 25.4380087,
+   "lon": 81.8407068,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211003",
+    "addr:street": "Bahadurganj",
+    "amenity": "bank",
+    "branch": "Bahadurganj",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10894066350,
+   "lat": 25.4557056,
+   "lon": 81.8361265,
+   "tags": {
+    "amenity": "bank",
+    "brand": "AU Small Finance Bank",
+    "brand:wikidata": "Q48729722",
+    "name": "AU Small Finance Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10896850197,
+   "lat": 25.3776359,
+   "lon": 81.8447178,
+   "tags": {
+    "amenity": "fuel",
+    "name": "GAYATRI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10896850199,
+   "lat": 25.3769574,
+   "lon": 81.8488699,
+   "tags": {
+    "amenity": "atm",
+    "brand": "State Bank of India",
+    "brand:en": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "currency:INR": "yes",
+    "drive_through": "no",
+    "indoor": "yes",
+    "name": "SBI ATM",
+    "note": "Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/03/03)",
+    "opening_hours": "24/7",
+    "operator": "State Bank of India",
+    "operator:en": "State Bank of India",
+    "operator:wikidata": "Q1340361",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10896850200,
+   "lat": 25.3768992,
+   "lon": 81.8489718,
+   "tags": {
+    "amenity": "bank",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 10960113698,
+   "lat": 25.4720869,
+   "lon": 81.8682392,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Allahabad Bank",
+    "brand:wikidata": "Q2018840",
+    "name": "Allahabad Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11029469929,
+   "lat": 25.3924517,
+   "lon": 81.8638002,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:postcode": "211008",
+    "addr:street": "Mirzapur Road",
+    "amenity": "bank",
+    "branch": "Daud Nagar, Naini",
+    "brand": "ICICI Bank",
+    "brand:wikidata": "Q1653258",
+    "name": "ICICI Bank",
+    "short_name": "ICICI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11198939259,
+   "lat": 25.392236,
+   "lon": 81.8637364,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "level": "0",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720430,
+   "lat": 25.4646294,
+   "lon": 81.870656,
+   "tags": {
+    "amenity": "atm",
+    "description": "Atm machine",
+    "name": "Punjab National ATM"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720438,
+   "lat": 25.4657711,
+   "lon": 81.8719984,
+   "tags": {
+    "air_conditioning": "yes",
+    "amenity": "bank",
+    "atm": "yes",
+    "name": "United Bank Of India",
+    "opening_hours": "24/7"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720447,
+   "lat": 25.4635254,
+   "lon": 81.8658128,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Allahabad Bank",
+    "brand:wikidata": "Q2018840",
+    "name": "Allahabad Bank",
+    "operator": "Allahabad Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11694720465,
+   "lat": 25.4656341,
+   "lon": 81.8568128,
+   "tags": {
+    "amenity": "bank",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11697189652,
+   "lat": 25.4422,
+   "lon": 81.8837572,
+   "tags": {
+    "amenity": "bank",
+    "name": "STATE BANK OF INDIA"
+   }
+  },
+  {
+   "type": "node",
+   "id": 11715624943,
+   "lat": 25.442863,
+   "lon": 81.8670851,
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "name": "Bharat Petroleum"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12084578204,
+   "lat": 25.4517323,
+   "lon": 81.832585,
+   "tags": {
+    "addr:postcode": "211001",
+    "amenity": "bank",
+    "branch": "Prayagraj",
+    "brand": "City Union Bank",
+    "brand:en": "City Union Bank",
+    "brand:hi": "सिटी यूनियन बैंक",
+    "brand:ta": "சிட்டி யூனியன் வங்கி",
+    "brand:wikidata": "Q2040264",
+    "name": "City Union Bank",
+    "name:en": "City Union Bank",
+    "name:hi": "सिटी यूनियन बैंक",
+    "name:ta": "சிட்டி யூனியன் வங்கி",
+    "short_name": "CUB"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12088324140,
+   "lat": 25.447911,
+   "lon": 81.8343737,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "S P Marg",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12091984069,
+   "lat": 25.4514279,
+   "lon": 81.8301846,
+   "tags": {
+    "amenity": "bank",
+    "branch": "Main Branch Civil Lines",
+    "brand": "Canara Bank",
+    "brand:en": "Canara Bank",
+    "brand:hi": "केनरा बैंक",
+    "brand:kn": "ಕೆನರಾ ಬ್ಯಾಂಕ್",
+    "brand:pa": "ਕੇਨਰਾ ਬੈਂਕ",
+    "brand:pnb": "کینرا بینک",
+    "brand:ur": "کینرا بینک",
+    "brand:wikidata": "Q2003777",
+    "name": "Canara Bank",
+    "name:en": "Canara Bank",
+    "name:hi": "केनरा बैंक",
+    "name:kn": "ಕೆನರಾ ಬ್ಯಾಂಕ್",
+    "name:pa": "ਕੇਨਰਾ ਬੈਂਕ",
+    "name:pnb": "کینرا بینک",
+    "name:ur": "کینرا بینک"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12321301589,
+   "lat": 25.4292004,
+   "lon": 81.9115146,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12321301590,
+   "lat": 25.4292731,
+   "lon": 81.9118887,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Bank of India",
+    "brand:wikidata": "Q2004439",
+    "name": "Bank of India"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12321301594,
+   "lat": 25.4285452,
+   "lon": 81.9139336,
+   "tags": {
+    "amenity": "bank",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12321336612,
+   "lat": 25.4227224,
+   "lon": 81.9301706,
+   "tags": {
+    "amenity": "bank",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12330765714,
+   "lat": 25.4266737,
+   "lon": 81.919772,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Indian Bank",
+    "brand:wikidata": "Q2003789",
+    "name": "Indian Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12595798911,
+   "lat": 25.4517066,
+   "lon": 81.832531,
+   "tags": {
+    "amenity": "bank",
+    "name": "UNION BANK"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12717671701,
+   "lat": 25.4031572,
+   "lon": 81.8683077,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Bank of Maharashtra",
+    "brand:wikidata": "Q2004304",
+    "name": "Bank of Maharashtra"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12768666658,
+   "lat": 25.4515307,
+   "lon": 81.8308967,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Clive Road Civil Lines",
+    "brand": "ICICI Bank",
+    "brand:wikidata": "Q1653258",
+    "level": "1",
+    "name": "ICICI Bank",
+    "short_name": "ICICI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12791066268,
+   "lat": 25.4550469,
+   "lon": 81.8385977,
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211001",
+    "addr:street": "Tashkent Marg, Civil Lines",
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "PCD",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "level": "1",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12802529813,
+   "lat": 25.4397813,
+   "lon": 81.8408702,
+   "tags": {
+    "amenity": "bank",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12847183356,
+   "lat": 25.4269175,
+   "lon": 81.8361437,
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum",
+    "short_name": "HP"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12847185870,
+   "lat": 25.4385968,
+   "lon": 81.841458,
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "name": "Bharat Petroleum"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12869875457,
+   "lat": 25.3999303,
+   "lon": 81.8671591,
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Naini, Prayagraj",
+    "brand": "IDBI Bank",
+    "brand:wikidata": "Q3633485",
+    "name": "IDBI Bank",
+    "short_name": "IDBI"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12906090652,
+   "lat": 25.4486325,
+   "lon": 81.8631208,
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "name": "Indian Oil"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13061995816,
+   "lat": 25.4499006,
+   "lon": 81.8336808,
+   "tags": {
+    "amenity": "bank",
+    "branch": "Prayagraj (Main) Branch",
+    "brand": "Union Bank of India",
+    "brand:wikidata": "Q2004078",
+    "level": "0",
+    "name": "Union Bank of India",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13266416586,
+   "lat": 25.4199078,
+   "lon": 81.9283372,
+   "tags": {
+    "amenity": "bank",
+    "name": "Union Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13665066998,
+   "lat": 25.4501816,
+   "lon": 81.8329533,
+   "tags": {
+    "amenity": "bank",
+    "brand": "Karnataka Bank",
+    "brand:wikidata": "Q2042632",
+    "check_date": "2026-03-20",
+    "name": "Karnataka Bank"
+   }
+  },
+  {
+   "type": "node",
+   "id": 13988414379,
+   "lat": 25.4399021,
+   "lon": 81.8078196,
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "check_date": "2026-07-04",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14122495577,
+   "lat": 25.419128,
+   "lon": 81.9178334,
+   "tags": {
+    "amenity": "bank",
+    "name": "SBI ATM"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14288038101,
+   "lat": 25.4366092,
+   "lon": 81.7947679,
+   "tags": {
+    "addr:street": "30 Feet Road",
+    "amenity": "bank",
+    "check_date": "2026-10-16",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "node",
+   "id": 14465333724,
+   "lat": 25.4033958,
+   "lon": 81.9397233,
+   "tags": {
+    "amenity": "fuel",
+    "compressed_air": "yes",
+    "name": "Indian Oil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 198118098,
+   "center": {
+    "lat": 25.4494806,
+    "lon": 81.8366176
+   },
+   "tags": {
+    "addr:postcode": "211002",
+    "alt_name": "SBI Civil Lines Branch",
+    "amenity": "bank",
+    "brand:wikidata": "Q1340361",
+    "building": "yes",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "way",
+   "id": 230027888,
+   "center": {
+    "lat": 25.444027,
+    "lon": 81.8581809
+   },
+   "tags": {
+    "amenity": "fuel",
+    "name": "Petrol Pump"
+   }
+  },
+  {
+   "type": "way",
+   "id": 657862447,
+   "center": {
+    "lat": 25.4301816,
+    "lon": 81.8317682
+   },
+   "tags": {
+    "addr:city": "Allahabad",
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Bharat Petrolium",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "payment:cash": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 657862448,
+   "center": {
+    "lat": 25.4310669,
+    "lon": 81.8272098
+   },
+   "tags": {
+    "addr:city": "Allahabad",
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "Hindustan Petroleum",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "payment:cash": "yes"
+   }
+  },
+  {
+   "type": "way",
+   "id": 781941978,
+   "center": {
+    "lat": 25.4501005,
+    "lon": 81.8343012
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 786907443,
+   "center": {
+    "lat": 25.4305097,
+    "lon": 81.7877709
+   },
+   "tags": {
+    "amenity": "bank",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "building": "yes",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "way",
+   "id": 806290654,
+   "center": {
+    "lat": 25.4555842,
+    "lon": 81.8289159
+   },
+   "tags": {
+    "amenity": "fuel",
+    "name": "Petrol Pump"
+   }
+  },
+  {
+   "type": "way",
+   "id": 807051472,
+   "center": {
+    "lat": 25.4552524,
+    "lon": 81.8354361
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "fuel:diesel": "yes",
+    "fuel:petrol": "yes",
+    "name": "Bharat Petroleum"
+   }
+  },
+  {
+   "type": "way",
+   "id": 841671846,
+   "center": {
+    "lat": 25.4351362,
+    "lon": 81.7768832
+   },
+   "tags": {
+    "amenity": "bank",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "building": "yes",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "way",
+   "id": 870720141,
+   "center": {
+    "lat": 25.4356551,
+    "lon": 81.7762255
+   },
+   "tags": {
+    "amenity": "bank",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "building": "yes",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1095117938,
+   "center": {
+    "lat": 25.3925677,
+    "lon": 81.8640051
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1103086065,
+   "center": {
+    "lat": 25.4524247,
+    "lon": 81.8345725
+   },
+   "tags": {
+    "addr:city": "Prayagraj",
+    "addr:district": "Prayagraj",
+    "addr:postcode": "211001",
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "building": "shed",
+    "fuel:diesel": "yes",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1103710554,
+   "center": {
+    "lat": 25.404092,
+    "lon": 81.8729729
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1105119962,
+   "center": {
+    "lat": 25.4144274,
+    "lon": 81.8562748
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1105719038,
+   "center": {
+    "lat": 25.3901617,
+    "lon": 81.8640465
+   },
+   "tags": {
+    "amenity": "bank",
+    "brand": "Union Bank of India",
+    "brand:wikidata": "Q2004078",
+    "building": "yes",
+    "name": "Union Bank of India"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1123519940,
+   "center": {
+    "lat": 25.3949188,
+    "lon": 81.7566358
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "branch": "Rawatpur",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "building": "yes",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1155944909,
+   "center": {
+    "lat": 25.425919,
+    "lon": 81.7812347
+   },
+   "tags": {
+    "amenity": "bank",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "building": "yes",
+    "layer": "1",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1174151079,
+   "center": {
+    "lat": 25.4291103,
+    "lon": 81.7878891
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "name": "Bharat Petroleum",
+    "self_service": "no"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1285054642,
+   "center": {
+    "lat": 25.3903247,
+    "lon": 81.8639685
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Canara Bank",
+    "brand:en": "Canara Bank",
+    "brand:hi": "केनरा बैंक",
+    "brand:kn": "ಕೆನರಾ ಬ್ಯಾಂಕ್",
+    "brand:pa": "ਕੇਨਰਾ ਬੈਂਕ",
+    "brand:pnb": "کینرا بینک",
+    "brand:ur": "کینرا بینک",
+    "brand:wikidata": "Q2003777",
+    "building": "yes",
+    "name": "Canara Bank",
+    "name:en": "Canara Bank",
+    "name:hi": "केनरा बैंक",
+    "name:kn": "ಕೆನರಾ ಬ್ಯಾಂಕ್",
+    "name:pa": "ਕੇਨਰਾ ਬੈਂਕ",
+    "name:pnb": "کینرا بینک",
+    "name:ur": "کینرا بینک"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1300417128,
+   "center": {
+    "lat": 25.356163,
+    "lon": 81.8339888
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1300920904,
+   "center": {
+    "lat": 25.3892912,
+    "lon": 81.8646974
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum",
+    "short_name": "HP"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1329065140,
+   "center": {
+    "lat": 25.4285453,
+    "lon": 81.9139342
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "HDFC Bank",
+    "brand:wikidata": "Q631047",
+    "building": "yes",
+    "name": "HDFC Bank",
+    "short_name": "HDFC"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1329065143,
+   "center": {
+    "lat": 25.4227279,
+    "lon": 81.9301722
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "State Bank of India",
+    "brand:wikidata": "Q1340361",
+    "building": "yes",
+    "name": "State Bank of India",
+    "short_name": "SBI"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1329465339,
+   "center": {
+    "lat": 25.4292709,
+    "lon": 81.911889
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Bank of India",
+    "brand:wikidata": "Q2004439",
+    "building": "yes",
+    "name": "Bank of India"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1329465340,
+   "center": {
+    "lat": 25.4292015,
+    "lon": 81.911514
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Bank of Baroda",
+    "brand:wikidata": "Q2003797",
+    "building": "yes",
+    "name": "Bank of Baroda"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1332846647,
+   "center": {
+    "lat": 25.4266716,
+    "lon": 81.9197737
+   },
+   "tags": {
+    "amenity": "bank",
+    "atm": "yes",
+    "brand": "Indian Bank",
+    "brand:wikidata": "Q2003789",
+    "building": "yes",
+    "name": "Indian Bank"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1389441025,
+   "center": {
+    "lat": 25.4249459,
+    "lon": 81.9518312
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+   }
+  },
+  {
+   "type": "way",
+   "id": 1394085359,
+   "center": {
+    "lat": 25.412424,
+    "lon": 81.843862
+   },
+   "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "name": "Bharat Petroleum"
+   }
+  }
+ ]
 }
